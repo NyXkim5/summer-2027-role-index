@@ -1,5 +1,105 @@
 # Changelog
 
+## 2026-12-01
+
+Added 69:
+
+- Zoox — PhD Data Scientist Intern [Summer 2027] (Foster City, CA)
+- SpaceX — Production Technician - Entry Level (Redmond, WA)
+- Lucidmotors — Business Operations Intern (Amsterdam, NH)
+- Anduril — 2027 Division Operations Intern (Costa Mesa, California, United States)
+- Lucidmotors — Integrated Content & Communications Intern (Amsterdam, NH)
+- Datadog — Research Science Intern (PhD) (New York, New York, USA)
+- Gusto — Software Engineer Internship (Summer 2027) (New York, NY - Hybrid; San Francisco, CA)
+- Anduril — 2027 Business Systems Engineer Intern - AES (Costa Mesa, California, United States)
+- Anduril — 2027 New Grad Optical Engineer (Waltham, Massachusetts, United States)
+- Denali Therapeutics — Intern, Late Phase Analytical Development (South San Francisco, CA)
+- Idaho National Laboratory — Software Engineering Intern - Summer 2027 — Java/API Development for Neutronics Code (Idaho Falls, ID)
+- Idaho National Laboratory — Subsurface Research Intern - Summer 2027 (Idaho Falls, ID)
+- Nucor Steel Memphis, Inc. — NSMEM 2027 Electrical Summer Intern Program (Memphis, TN)
+- Trinity Health — Nurse Residency Program - 2027 Spring/Summer Graduates (Boise, ID)
+- Plante Moran — 2028 National Tax Office - M&amp;A Tax Consulting Intern (Cincinnati, OH)
+- Enveda — Natural Products Isolation Intern (Boulder, CO)
+- Scripps Health — RN - New Grad Residency Program - March 2027 (San Diego, CA)
+- Amazon — FY27 Pathways FTE MIT-LGO (Seattle, WA)
+- BMO U.S. — Analyst, Summer 2027 (Internship) - 10 Weeks (Jersey City, NJ)
+- Live Nation Entertainment — Strategy and Analytics Intern (Beverly Hills, CA)
+- Crowe — MSFT AI Business Solutions Implementation Intern (Atlanta, GA)
+- Wolverine Trading — Entry Level C++ Software Engineer (Spring 2027 Graduates) (Chicago, IL)
+- Engtal — Sales Executive (2027 Graduate Program) (Chicago, IL)
+- Optomi — New Grad Recruiter | January 11, 2027 Start (Dallas-Fort Worth Metroplex)
+- Mary Washington Healthcare — 2027 New Grad-RN-Lee's Hill ED-1st Cohort-Through March 2027 Grads-Able to start by June 30th (Fredericksburg, VA)
+- Mary Washington Healthcare — 2027 New Grad-RN-Stafford Emergency Dept-1st Cohort-Through March 2027 Grads-Able to start by June 30th (Stafford, VA)
+- HCA Florida Osceola Hospital — New Grad RN Residency (Kissimmee, FL)
+- Sandhills Global — Business Analyst Intern (Lincoln, NE)
+- Honeywell Aerospace — Intern (Bachelor's) - Fall Co-Op (Phoenix, AZ)
+- Sensata Technologies — Electrical Engineer Intern (Dynapower) - Summer 2027 (South Burlington, VT)
+- The Toro Company — IT Business Analyst Intern - Ditch Witch (Noble County, OK)
+- Ascension — New Graduate Nurse Residency (Nashville, TN)
+- Watts Water Technologies — Finance Leadership Development Program (North Andover, MA)
+- Nissan Motor Corporation — Aftersales Business Planning Intern - Summer 2027 - Franklin, TN (Franklin, TN)
+- LPL Financial — New Grad Summer 2027 - Financial Service Professional (Tempe) (Tempe, AZ)
+- Frazier &amp; Deeter — Campus 2028 Summer Assurance Intern (Huntsville, AL)
+- Northrop Grumman — 2027 Electronics Engineer Intern - Manhattan Beach CA (Manhattan Beach, CA)
+- Nestlé — 2027 Science &amp; Analytical Internship (Marysville, OH)
+- Plante Moran — 2027 Business Technology Advisory Consulting Intern (Southfield, MI)
+- Plante Moran — 2027 Family Office - Estate Planning Advisor Entry Level (East Lansing, MI)
+- Central Bank — Retail Banking Intern - Summer 2027 (Lees Summit, MO)
+- JPMorganChase — 2027 Latin American Debt Capital Markets Analyst Internship - Emerging Talent Summer Experience Program (New York, NY)
+- Enterprise — Summer 2027 Management Trainee Sales Internship - Anchorage (Anchorage, AK)
+- FIS — Commercial Product Manager I, FIS University Program (Jacksonville, FL)
+- SAP — SAP iXp Intern - Business Transformation (Newtown Square, PA)
+- Lincoln International — 2028 Summer Analyst Intern | M&amp;A (Richmond, VA)
+- IMA Financial Group, Inc. — Employee Benefits Private Equity M&amp;A Intern - Summer 2027 (Denver, CO)
+- Molex — 2027 Molex OCG Global Leadership Development Program (Lisle, IL)
+- Dow — 2026-2027 Campus Graduate - Commercial Development Program (Midland, MI)
+- LSEG — AI Product &amp; Business Graduate Associate (New York, NY)
+- WPS—A health solutions company — Business Analyst Intern-Summer 2027 (Georgia, United States)
+- IMA Financial Group, Inc. — IMA Advisors Intern - Summer 2027 (Denver, CO)
+- NLP Logix — Technical Business Analyst Intern (Jacksonville, FL)
+- Tokio Marine HCC — Associate Business Systems Analyst Intern (Wakefield, MA)
+- State Street — Global End User Experience - Workplace Technology Analyst, Full-time Internship (Jan - June 2027) (Quincy, MA)
+- IBM — Delivery Consultant Intern - Entry Level Sales Program 2027 (Boston, KY)
+- Rivian — Business and Administrative Intern - Strategy Analyst, CCO Strategy and Program Management (Palo Alto, CA)
+- Brite Consulting — Business Systems &amp; Automation Intern (San Antonio, TX)
+- Voya Investment Management — IM Entry Level Analyst Program - Equity Research Associate (New York, NY)
+- Susquehanna — Quantitative Systematic Trading Intern (PhD, Summer 2027) (New York, NY)
+- Susquehanna — Quantitative Systematic Trading Intern (Master's, Summer 2027) (New York, NY)
+- Google — Software Engineering Intern, BS (Summer 2027) (Mountain View, CA (multiple US))
+- Uber — Software Engineering Intern (Summer 2027, Uber Career Prep) (San Francisco, CA / Seattle, WA / Sunnyv)
+- Western Digital — Software Engineering Intern (Summer 2027) (San Jose, CA)
+- Chicago Trading Company — Quant Trading Intern (Summer 2027) (Chicago, IL)
+- Kearney & Company — IT Audit Intern (Summer 2027) 🇺🇸 (Alexandria, VA (remote))
+- Second Order Effects — Electrical Engineering Intern (Summer 2027) (El Segundo, CA / Redmond, WA)
+- The Trade Desk — Software Engineering Intern (North America, Summer 2027) (Denver, CO (multiple US))
+- Akuna Capital — Software Engineer Intern (Summer 2027, Python / C++ / Full Stack / C# .NET) (Chicago, IL)
+
+Closed 21:
+
+- Palantir — Forward Deployed Infra Engineer, New Grad, US Government Aug 31
+- Neros — Mechanical Engineer Intern - Summer 2027 21 Nov
+- SpaceX — New Graduate Engineer, Electrical - '26/'27 (Starlink) 14 Aug
+- The Nuclear Company — Spring 2027 AI/ML Engineering Intern 7 Aug
+- Rocket Lab — HITL Engineering Intern Summer 2027 9 Sep
+- Muonspace — Environmental Test Engineering Intern (Summer 2027) 2 Oct
+- ID.me — Summer 2027 - Associate Product Manager (New Grad) 8 Sep
+- Epic Games — Product Management Intern 29 Sep
+- Palantir — Forward Deployed Infra Engineer, New Grad, US Government
+- Zipline — Operations Experience Intern, Summer 2027
+- Zipline — Strategic Engagements &amp; Events Intern (Spring 2027) 11 Aug
+- Pinterest — Master's University Grad Data Scientist (USA) 1 Oct
+- Zipline — Civil and Structural Engineer Intern (Summer 2027) 20 Aug
+- Notion — Software Engineer Intern, Mobile (Winter 2027) 24 Sep
+- Pinterest — University Grad Software Engineer 2027 (USA) 1 Oct
+- Epic Games — Communications Intern 14 Sep
+- Pinterest — Master's University Grad Machine Learning Engineer 2027 (USA) 1 Oct
+- Pinterest — PhD University Grad Machine Learning Engineer (USA) 1 Oct
+- Epic Games — SDET Intern 7 Oct
+- Regent — Mechanical Engineering Co-Op 3 Nov
+- Gusto — Gusto Insights Intern 20 Nov
+
+Trimmed 60 stale wide-net rows.
+
 ## 2026-11-29
 
 Added 60:
