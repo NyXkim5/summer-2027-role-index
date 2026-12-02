@@ -1,5 +1,124 @@
 # Changelog
 
+## 2026-12-02
+
+Added 82:
+
+- Lucidmotors — Sales Operations Intern (Amsterdam, NH)
+- Robinhood — Corporate and Commercial Legal Intern (Summer 2027) (Washington, DC)
+- Robinhood — Corporate Treasury Operations Intern (Summer 2027) (New York, NY; Washington, DC)
+- Robinhood — Crypto Legal Intern (Summer 2027) (Washington, DC)
+- Robinhood — Finance and Strategy Intern (Summer 2027) (Menlo Park, CA; New York, NY)
+- Robinhood — Financial Analyst Intern (Summer 2027) (New York, NY)
+- Rocket Lab — RF Design Intern (Long Beach, CA)
+- Robinhood — Capital Markets Intern (Summer 2027) (New York, NY)
+- Robinhood — Corporate Systems Intern (Summer 2027) (Menlo Park, CA)
+- Robinhood — Crypto Compliance Intern (Summer 2027) (New York, NY)
+- Robinhood — Enterprise Security Intern (Summer 2027) (Menlo Park, CA)
+- Robinhood — External Affairs Intern (Summer 2027) (New York, NY; Washington, DC)
+- Robinhood — Government Affairs Intern (Summer 2027) (Washington, DC)
+- Robinhood — Internal Audit Intern (Summer 2027) (Chicago, IL; Menlo Park, CA)
+- Robinhood — Internal Communications Intern (Summer 2027) (New York, NY)
+- Robinhood — Investor Relations Intern (Summer 2027) (New York, NY)
+- Robinhood — Product Regulatory and Privacy Intern (Summer 2027) (New York, NY; Washington, DC)
+- Robinhood — Enterprise Risk Management Intern (Summer 2027) (Washington, DC)
+- Robinhood — Product Design Intern (Summer 2027) (New York, NY)
+- Robinhood — Software Engineering Intern, iOS (Summer 2027) (Menlo Park, CA)
+- Lucidmotors — Intern, IT Infrastructure, Summer 2027 (Newark, CA)
+- Anduril — 2027 Optical Engineer Intern (Boulder, Colorado, United States; Waltha)
+- Lincoln International — 2028 Summer Analyst Intern | M&amp;A (Chicago, IL)
+- Samet Corporation — Summer 2027 Real Estate Internship Program – Greensboro, NC (Greensboro, NC)
+- Archer — Banking Analyst (Coverage M&amp;A) Graduate Program 2027 New York City (New York, NY)
+- Sandisk — Bachelors - Finance &amp; Accounting Rotation Program (2027 New College Graduates) (Milpitas, CA)
+- StoneX Group Inc. — Commodities Leadership Development Program (Kansas City, MO)
+- Vertex Pharmaceuticals — Spring 2027 Co-op, Performance Excellence and Business Transformation (Boston, MA)
+- Trane Technologies — Business Systems Analyst Internship (La Crosse, WI)
+- BioSpace — Undergrad Intern - Commercialization Technology and Decision Support (Summer 2027) (Washington, DC)
+- NVIDIA — Business Operations Innovation Intern, Software and Services Operations – 2027 (Santa Clara, CA)
+- Piedmont HealthCare — RN Residency Summer 2027 - Piedmont Walton (Monroe, GA)
+- Piper Sandler — Campus Recruiting – 2028 Investment Banking Summer Analyst – Charlotte, NC (Charlotte, NC)
+- Guggenheim Securities — 2028 Guggenheim Securities Investment Banking Summer Analyst - Richmond Healthcare (Richmond, VA)
+- Wells Fargo — 2028 Investment Banking Summer Internship – Early Careers (Charlotte, NC)
+- Labcorp — Intern - Mergers &amp; Acquisitions Integration (Durham, NC)
+- Baird — Internship - Investment Banking Analyst, Chicago, IL and Milwaukee, WI (Summer 2028) (Milwaukee, WI)
+- Voya Investment Management — IM Entry Level Analyst Program: Fund Product Development Analyst (Scottsdale, AZ)
+- Xylem — Engineering Leadership Development Program (Morrisville, NC)
+- Piedmont HealthCare — RN Residency Spring 2027 - Piedmont Augusta (Augusta, GA)
+- Futridge — Professional Services Leadership Development Program (Mayfield Heights, OH)
+- NVIDIA — Product Manager MBA Intern, Enterprise AI - Summer 2027 (Santa Clara, CA)
+- iHeartMedia — Business Analyst Intern (New York, NY)
+- The Campbell's Company — Business Analyst (Co-op), DA&amp;AI (United States)
+- Adobe — 2027 Intern - Digital Strategy Analyst, Strategic Advisory (New York, NY)
+- Ericsson — Finance Transformation Intern (Plano, TX)
+- St. Luke's Health System — New Grad RN - STAR Residency - Spring 2027 - Treasure Valley - 160928 (Boise, ID)
+- Saint Alphonsus — Nurse Residency Program - 2027 Spring/Summer Graduates (Boise, ID)
+- Enercon Services, Inc. — New Graduate- Associate Hydrogeologist (Naperville, IL)
+- WSP in the U.S. — Early Career Geologist (Savannah, GA)
+- St. Luke's Health System — New Grad RN - STAR Residency - Spring 2027 - Magic Valley - 161003 (Twin Falls, ID)
+- Enercon Services, Inc. — New Graduate- Associate Environmental Licensing – Air Specialist (Naperville, IL)
+- Flowserve Corporation — IGNITE Leadership Development Program (Irving, TX)
+- BMO U.S. — Analyst, Summer 2027 (Internship) - 10 Weeks (New York, United States)
+- Crowe — AI Functional Intern (Chicago, IL)
+- New York Power Authority — Digital Transformation Office Intern (White Plains, NY)
+- EyeMed Vision Care — EyeMed Business Transformation &amp; Analytics Summer 2027 Intern (Mason, OH)
+- Wolverine Trading — Entry Level C++ Software Engineer (December 2026 Graduates) (Chicago, IL)
+- BRG — 2027 Summer Associate (Intern) - Corporate Finance - Healthcare Transaction Advisory - Nashville, TN (Nashville, TN)
+- Citi — Banking - Investment Banking, Full Time Analyst, Houston - US 2027 (Houston, TX)
+- Momentum — 2027 Launch Graduate Program: Procurement Analyst (Dallas, TX)
+- STERIS — Intern, Mobile Solutions (Birmingham, AL)
+- S&amp;P Global — Summer intern, iLevel – GP MDS (Dallas, TX)
+- Ryan — Summer 2027 Intern, Personal Property Tax (Overland Park, KS)
+- Deutsche Bank — Deutsche Bank Graduate Program - Group Audit - Jacksonville 2027 (Jacksonville, FL)
+- Plante Moran — 2027 State and Local Tax (SALT) Intern (Cleveland, OH)
+- IBM — Quote to Cash Intern 2027 (Armonk, NY)
+- Ericsson — Strategy Analyst Intern (Plano, TX)
+- LPL Financial — New Grad January 2027 - Financial Service Professional (Fort Mill) (Fort Mill, SC)
+- Kearney & Company — IT Audit Intern (Summer 2027) 🇺🇸 (Alexandria, VA (remote))
+- Netic — Software Engineer Intern, Agent Platform / Full Stack (2026-2027) (San Francisco, CA)
+- Neuralink — Software Engineer Intern, BCI Applications ⏳ (Fremont, CA)
+- Western Digital — Software Engineering Co-op (Winter 2027) (Milpitas, CA)
+- Point72 — Quantitative Research Intern (Summer 2027) (New York, NY)
+- Capital One — Product Development Internship Program (Summer 2027) (McLean, VA / Plano, TX)
+- Solar Turbines (Caterpillar) — IT Intern (2027) (San Diego, CA)
+- Solar Turbines (Caterpillar) — Business Analyst Intern (2027) (San Diego, CA)
+- Hudson River Trading — Software Engineering Intern (Summer 2027, C++ / Python) (New York, NY (multiple))
+- Arrowstreet Capital — Quantitative Researcher Intern (Boston, MA)
+- Arrowstreet Capital — Quantitative Developer Intern (Boston, MA)
+- Flow Traders — Quantitative Trading Intern (Summer 2027) (New York, NY)
+- Palantir — Software Engineer Intern (Summer 2027, grad 2028) (New York, NY (multiple US))
+
+Closed 27:
+
+- Anduril — 2027 Early Career Warhead Engineer 19 Oct
+- Neros — Autonomy Intern - Summer 2027 21 Nov
+- Neros — Electrical Engineering Intern - Summer 2027 21 Nov
+- Neros — Firmware/Embedded Software Engineer Intern - Summer 2027 21 Nov
+- Rocket Lab — Test Engineering Intern Spring 2027 24 Sep
+- Zipline — Corporate Tax Intern (Summer 2027) 8 Oct
+- SpaceX — Business Analyst, Starlink Market Analysis
+- Rocket Lab — People &amp; Culture Intern Spring 2027 17 Sep
+- Anduril — 2027 Early Career Division Operations 14 Oct
+- Scoutmotors — Intern, Brand &amp; Strategy 9 Nov
+- Scoutmotors — Intern, Finance 9 Nov
+- Scoutmotors — Intern, Legal 9 Nov
+- Scoutmotors — Intern, Procurement 9 Nov
+- Scoutmotors — Intern, Sales &amp; Marketing 9 Nov
+- Accenture Federal Services — Recruiting Research Analyst (Entry Level) 24 Nov
+- Samsara — Software Engineering Internship - San Francisco 6 Nov
+- Regent — Human Factors (Winter Co-Op) 3 Nov
+- Scoutmotors — Intern, Design 9 Nov
+- Scoutmotors — Intern, Digital Products 9 Nov
+- Scoutmotors — Intern, Engineering 9 Nov
+- Scoutmotors — Intern, Human Resources 9 Nov
+- Scoutmotors — Intern, IT 9 Nov
+- Scoutmotors — Intern, Production 9 Nov
+- Scoutmotors — Intern, Products 9 Nov
+- Scoutmotors — Intern, Quality 9 Nov
+- Scoutmotors — Intern, Administration - Business Transformation 9 Nov
+- General Matter — Automation &amp; Controls Engineer, New Grads 17 Nov
+
+Trimmed 60 stale wide-net rows.
+
 ## 2026-12-01
 
 Added 69:
