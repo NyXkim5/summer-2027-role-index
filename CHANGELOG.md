@@ -1,5 +1,87 @@
 # Changelog
 
+## 2026-12-03
+
+Added 60:
+
+- ESP Associates, Inc. — Summer 2027 Intern - Land Development (Fayetteville, AR)
+- BDO USA — Tax Intern, Transfer Pricing - Summer 2027 (Boston) (Boston, MA)
+- Northrop Grumman — 2027 International Strategy and Business Development Intern - McLean VA (McLean, VA)
+- Withum — Valuation Consulting Summer Internship 2027 (Boston, MA)
+- State of Missouri — GCO Summer Internship - 5050500 (Jefferson City, MO)
+- Ericsson — Technology and AI Intern (Plano, TX)
+- Pentair — 2027 Engineering Leadership Development Program - Computer Engineering (Golden Valley, MN)
+- CVS Health — Finance Leadership Development Program (Hartford, CT)
+- Ryan — Summer 2027 Intern, Real Property Tax (Sacramento, CA)
+- GSI Environmental Inc. — Summer 2027 Internship (Helena, MT)
+- Motorola Solutions — Presales Systems Engineer Intern (Summer 2027 Internship) (San Diego, CA)
+- Lawrence Livermore National Laboratory — Nuclear and Chemical Sciences Division Graduate Intern - Summer 2027 (Livermore, CA)
+- Patrick Industries, Inc. — Leadership Development Program, Impact (Elkhart, IN)
+- PruittHealth — Administrative Residency Training Program – Skilled Nursing Facility (Norcross, GA)
+- Micron Technology — Intern - Corporate Development (Boise, ID)
+- Plante Moran — 2028 National Tax Office - M&amp;A Tax Consulting Intern (Cleveland, OH)
+- Martin Marietta — Intern, Geology (Summer 2027) (Raleigh, NC)
+- LSEG — Business Graduate Programme (FTSE Russell) (New York, NY)
+- Marsh — Finance Leadership Development Program (FLDP) Associate, New York- 2027 (New York, NY)
+- Seagate Technology — DNA Data Storage Research Intern - Summer 2027 (Shakopee, MN)
+- S&amp;P Global — CREDit Graduate Program Analyst (New York, NY)
+- Entegris — Entegris Leadership Development Program - Supply Chain (Bedford, MA)
+- Deutsche Bank — Deutsche Bank Graduate Program - Chief Risk Office - New York 2027 (New York, NY)
+- Republic Airways — Republic Leadership Development Program - 2027 (Carmel, IN)
+- Kearney & Company — IT Audit Intern (Summer 2027) 🇺🇸 (Alexandria, VA (remote))
+- Arrowstreet Capital — Quantitative Researcher Intern (Boston, MA)
+- Arrowstreet Capital — Quantitative Developer Intern (Boston, MA)
+- Palantir — Software Engineer Intern, Infrastructure (Summer 2027, grad 2028) (New York, NY (multiple US))
+- Palantir — Software Engineer Intern, Production Infrastructure (Summer 2027, grad 2028) (New York, NY (multiple US))
+- Palantir — Software Engineer Intern, Defense Tech (Summer 2027, grad 2028) (Washington, DC (multiple US))
+- Palantir — Year at Palantir, Forward Deployed Software Engineer Intern ⏳ (New York, NY (multiple US))
+- LA-Tech.org — Technical Intern, Software / Cyber / AI (Spring 2027, remote) (Los Angeles, CA / Remote (US))
+- JPMorganChase — Corporate Analyst Development Program Summer Analyst (2027) 🛂 (New York, NY (multiple US))
+- Two Sigma — AI Research Scientist Intern (MS / PhD) (New York, NY)
+- Optiver — Quantitative Research Intern (PhD, Austin) (Austin, TX)
+- Two Sigma — Quantitative Researcher Intern (New York, NY)
+- Optiver — Software Engineer Intern (Austin) (Austin, TX)
+- Optiver — Software Engineer Intern (Chicago) (Chicago, IL)
+- Optiver — Quantitative Intern (Chicago, IL)
+- IMC Trading — Software Engineer Intern (Summer 2027) (Chicago, IL)
+- IMC Trading — Quantitative Research Intern (Summer 2027, BS / MS) (Chicago, IL)
+- IMC Trading — Machine Learning Research Intern (Summer 2027) (Chicago, IL)
+- IMC Trading — Hardware Engineer Intern (Summer 2027) (Chicago, IL)
+- IMC Trading — Quantitative Trader Intern (Summer 2027) (Chicago, IL)
+- Susquehanna — Operations Intern (Summer 2027, June start) (Bala Cynwyd, PA)
+- GE Appliances — Software Engineering Co-op (Spring 2027) (Louisville, KY)
+- Dedalus Labs — Systems Engineer / Product Manager Intern (Summer 2027) (San Francisco, CA)
+- Rippling — Software Engineer Intern, Backend / Full Stack / ML (Winter 2027) (San Francisco, CA / New York, NY / Seatt)
+- CTGT — Software Engineering Intern / Research Intern, Interpretability (Summer 2027) (San Francisco, CA)
+- Virtu Financial — Quantitative Researcher Intern (2027, Undergrad) (New York, NY)
+- Medpace — Feasibility Informatics Intern / Co-op (Spring 2027) (Cincinnati, OH)
+- Amazon — Operations Finance Rotational Program Intern 🛂 (Seattle, WA / Arlington, VA)
+- Delta Air Lines — Reservations Co-op (Spring 2027, data analytics / process improvement) (Atlanta, GA)
+- Midmark — Firmware Engineering Co-op (Spring 2027) (Versailles, OH)
+- JPMorganChase — Markets Summer Analyst (2027, Sales / Trading / Structuring / Digital Markets) 🛂 (New York, NY (multiple US))
+- JPMorganChase — Commercial & Investment Bank Innovation Development Summer Analyst, Product Track (2027) 🛂 (Chicago, IL (multiple US))
+- Affinius Capital — Data Scientist Intern (San Antonio, TX)
+- Circleback — Software Engineering Intern (Summer 2027) 🛂 (San Francisco, CA)
+- StepStone Group — Private Equity Infrastructure & Real Assets Summer Analyst 🛂 (New York, NY)
+- Voloridge Investment Management — Quantitative Developer Intern (2027) (Jupiter, FL)
+
+Closed 12:
+
+- True Anomaly — Apprentice Technician 25 Sep
+- Rocket Lab — Test Engineering Intern - Manufacturing Spring 2027 17 Sep
+- SpaceX — New Graduate Engineer, Software (Starfall) 28 Sep
+- SpaceX — Apprentice Welder 13 Oct
+- SpaceX — Starlink Aviation Production Technician (Entry Level, Temporary) 4 Nov
+- SpaceX — New Graduate Engineer, Aerospace Software (Starfall) 12 Nov
+- Zipline — Supply Chain Business Operations Intern, Summer 2027
+- Zipline — Accounting Intern, Summer 2027
+- Zipline — Accounting Intern (Spring 2027) 18 Aug
+- Rocket Lab — Government Operations Intern Spring 2027 2 Oct
+- Rocket Lab — Government Operations Intern Spring 2027 2 Oct
+- Epic Games — Engine Programmer Intern 21 Sep
+
+Trimmed 60 stale wide-net rows.
+
 ## 2026-12-02
 
 Added 82:
