@@ -1,5 +1,101 @@
 # Changelog
 
+## 2026-12-04
+
+Added 63:
+
+- Regent — Product Strategy Intern (North Kingstown, Rhode Island, USA)
+- Lucidmotors — Accounting Intern (Amsterdam, NH)
+- Metron — Technical Summer Internship - Electrical Engineering & Applied Computing (Portland, OR)
+- Alvarez &amp; Marsal — Intern, Global Transaction Tax - Summer 2027 (Miami, FL)
+- Entegris — CMP Pad R&amp;D Summer Intern - Summer 2027 (Hillsboro, OR)
+- BNP Paribas — 2027 - Summer Associate Internship – Global Banking, Corporate Finance (New York, NY)
+- Shell — Shell Graduate Program 2027 - United States (Houston, TX)
+- Whirlpool Corporation — Global Supply Chain Leadership Development Program (GSCLDP) - Full Time (Benton Harbor, MI)
+- Axon — Leadership Development Program 2027 (Boston, MA)
+- ION — Rotational Analyst, 2027 Leadership Development Program, Chicago (Chicago, IL)
+- BAE Systems, Inc. — Engineering Leadership Development (ELDP), AMS Defense (Manchester, NH)
+- Collins Aerospace — Strategy &amp; Business Development Intern (Summer 2027) (Charlotte, NC)
+- CNH — IT Salesforce CRM Business Analytics Intern (New Holland, PA)
+- Deutsche Bank — Deutsche Bank Graduate Programme - Technology, Data and Innovation (TDI) – Cary 2027 (Cary, NC)
+- Boston Consulting Group (BCG) — Associate, Short Lead Time Campus, Great Lakes (Chicago, IL)
+- Ryan — Summer 2027 Intern, State Income/Franchise Tax (Sacramento, CA)
+- Ryan — Summer 2027 Intern, Sales and Use Tax (The Woodlands, TX)
+- Sonatype — Software Engineer Intern - 2027 Summer (Atlanta, GA)
+- Baird — Internship - Investment Banking Analyst, Defense, Space &amp; Government ( Tysons Corner, VA Summer 2028) (Tysons Corner, VA)
+- GLC Advisors &amp; Co., LLC — Class of 2027 Full Time Analyst (Los Angeles, CA)
+- Ryan — Summer 2027 Intern, Business Solutions (Plano, TX)
+- Citi — Client - Global Strategy &amp; Macro Group, Full Time Analyst, New York City - US, 2027 (New York, NY)
+- Metro Vein Centers — Early-Career Physician Apprentice Program — Outpatient Vein Care (Full Paid Training Provided) (Detroit, MI)
+- GSI Environmental Inc. — Summer 2027 Internship (Missoula, MT)
+- Avient Corporation — Marketing Associate - 2027 Leadership Development Program (Avon Lake, OH)
+- Nissan Motor Corporation — Applied AI &amp; Business Innovation Intern - Summer 2027 - Franklin, TN (Franklin, TN)
+- Day One Partners — Talent Partner (New Grad) - January Start Date (Los Angeles, CA)
+- Denali Therapeutics — Intern, Late Phase Analytical Development (South San Francisco, CA)
+- Trinity Health — Nurse Residency Program - 2027 Spring/Summer Graduates (Boise, ID)
+- Crowe — MSFT AI Business Solutions Implementation Intern (Atlanta, GA)
+- Engtal — Sales Executive (2027 Graduate Program) (Chicago, IL)
+- Honeywell Aerospace — Intern (Bachelor's) - Fall Co-Op (Phoenix, AZ)
+- Kearney & Company — IT Audit Intern (Summer 2027) 🇺🇸 (Alexandria, VA (remote))
+- Unison (GE Aerospace) — Engineering Intern (Summer 2027) 🛂 🇺🇸 (Jacksonville, FL)
+- Five Rings — Software Developer Intern (Summer 2027) (New York, NY)
+- Five Rings — Quantitative Trader Intern (Summer 2027) (New York, NY)
+- Old Mission — Software Engineer Intern (Summer 2027, June Start) (Chicago, IL)
+- BAE Systems — Software Engineering Intern I (Summer 2027) 🇺🇸 (Nashua, NH)
+- Arrowstreet Capital — Quantitative Researcher Intern (Boston, MA)
+- Arrowstreet Capital — Quantitative Developer Intern (Boston, MA)
+- DTCC — Information Technology Intern (2027 Summer) 🛂 (Jersey City, NJ (multiple US))
+- Two Sigma — AI Research Scientist Intern (MS / PhD) (New York, NY)
+- Tower Research Capital — Quantitative Trader Intern (Summer 2027) (New York, NY / Chicago, IL)
+- Tower Research Capital — Quantitative Developer Intern (Summer 2027) (New York, NY / Chicago, IL)
+- Optiver — Quantitative Research Intern (PhD, Austin) (Austin, TX)
+- Optiver — Quantitative Research Intern (PhD, Chicago) (Chicago, IL)
+- Two Sigma — Quantitative Researcher Intern (New York, NY)
+- Optiver — Software Engineer Intern (Austin) (Austin, TX)
+- Optiver — Software Engineer Intern (Chicago) (Chicago, IL)
+- Optiver — Quantitative Intern (Chicago, IL)
+- Susquehanna — Operations Intern (Summer 2027, June start) (Bala Cynwyd, PA)
+- GE Appliances — Software Engineering Co-op (Spring 2027) (Louisville, KY)
+- Midmark — Firmware Engineering Co-op (Spring 2027) (Versailles, OH)
+- Affinius Capital — Data Scientist Intern (San Antonio, TX)
+- Circleback — Software Engineering Intern (Summer 2027) 🛂 (San Francisco, CA)
+- Voloridge Investment Management — Quantitative Research Intern (2027) (Jupiter, FL)
+- GE Aerospace — Engines Engineering Co-op, Computer/Software Engineering (Spring 2027, Returning Students) 🛂 🇺🇸 (Cincinnati, OH / Lynn, MA)
+- Solar Turbines (Caterpillar) — Gas Compressor Data Analyst Intern 🛂 (San Diego, CA)
+- TSMC Arizona — Engineering Intern (12 roles: process, equipment, CIM / software) (Phoenix, AZ)
+- GE Appliances — Digital Technology Intern (Spring 2027) (Louisville, KY)
+- Skydio — Software Engineer Intern (Fall 2026 / Winter 2027) (San Mateo, CA)
+- Stoke Space — Software Engineer Intern 🇺🇸 (Kent, WA)
+- D. E. Shaw — Software Developer Intern (New York, NY)
+
+Closed 23:
+
+- Anduril — 2026 Early Career Manufacturing Engineer 2 Jul
+- Anduril — 2027 Flight Software Engineer Intern 15 Sep
+- Anduril — Winter 2027 Reliability Engineer Co-op 5 Oct
+- Zipline — Software Systems Validation Intern (Summer 2027) 19 Aug
+- Rocket Lab — Flight Software Intern Summer 2027 9 Sep
+- Rocket Lab — Fluid Systems Intern Summer 2027 9 Sep
+- Astranis — Production Quality Intern (Winter 2027) 18 Sep
+- Anduril — Winter 2027 Technical Program Management Co-op 15 Sep
+- Pinterest — Product Design Intern (USA) 9 Nov
+- Zipline — Strategic Engagements &amp; Events Intern (Summer 2027) 11 Aug
+- Anduril — Winter 2027 Supply Chain Analyst Co-op 15 Sep
+- Coinbase — Credit Risk Intern 8 Sep
+- Zipline — Data Analytics Intern (Spring 2027) 10 Sep
+- Rocket Lab — Propulsion Analyst Intern Spring 2027 16 Sep
+- Rocket Lab — Security Analyst Intern Summer 2027 16 Sep
+- Charles River Associates — Analyst Intern (Labor &amp; Employment practice) - Winter/Spring 2027 30 Sep
+- Epic Games — Level Design Intern Aug 31
+- Epic Games — Tools Programmer Intern 19 Aug
+- Pinterest — Software Engineer Intern 2027 (USA) 1 Oct
+- IMC Trading — Software Engineer Intern (Summer 2027) via tracker: sndsh404
+- IMC Trading — Hardware Engineer Intern (Summer 2027) via tracker: sndsh404
+- IMC Trading — Quantitative Trader Intern (Summer 2027) via tracker: sndsh404
+- Voloridge Investment Management — Quantitative Developer Intern (2027) via tracker: sndsh404
+
+Trimmed 60 stale wide-net rows.
+
 ## 2026-12-03
 
 Added 60:
