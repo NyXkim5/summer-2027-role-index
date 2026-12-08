@@ -1,5 +1,95 @@
 # Changelog
 
+## 2026-12-08
+
+Added 68:
+
+- SpaceX — New Graduate Engineer, Chemical & Materials - '26/'27 (Starlink/Starmind) (Bastrop, TX)
+- SpaceX — New Graduate Engineer, Electrical - '26/'27 (Starlink/Starmind) (Bastrop, TX)
+- Pinterest — Software Engineer Intern, AI Enablement (USA) (San Francisco, CA, US; Seattle, WA, US)
+- Lincoln International — 2027 Summer Analyst Intern, Asset-backed Finance (New York, NY)
+- GRVTY — AI Scientist Intern (Cambridge, Massachusetts, United States)
+- Duolingo — Creative Technology, Thrive Intern (Pittsburgh, PA)
+- Duolingo — Motion Designer Thrive Intern (Detroit, MI)
+- Duolingo — Technical Animator, Thrive Intern (Pittsburgh, PA)
+- Advantage Solutions — Daymon Business Analyst Intern (San Antonio, TX)
+- Wells Fargo — Early Careers Business Integration Lead (Charlotte, NC)
+- ION — Rotational Analyst, 2027 Leadership Development Program, Chicago (Chicago, IL)
+- Collins Aerospace — Strategy &amp; Business Development Intern (Summer 2027) (Charlotte, NC)
+- Ryan — Summer 2027 Intern, Business Solutions (Plano, TX)
+- Citi — Client - Global Strategy &amp; Macro Group, Full Time Analyst, New York City - US, 2027 (New York, NY)
+- Nissan Motor Corporation — Applied AI &amp; Business Innovation Intern - Summer 2027 - Franklin, TN (Franklin, TN)
+- Kearney & Company — IT Audit Intern (Summer 2027) 🇺🇸 (Alexandria, VA (remote))
+- Arrowstreet Capital — Quantitative Researcher Intern (Boston, MA)
+- Arrowstreet Capital — Quantitative Developer Intern (Boston, MA)
+- Palantir — Year at Palantir, Forward Deployed Software Engineer Intern ⏳ (New York, NY (multiple US))
+- LA-Tech.org — Technical Intern, Software / Cyber / AI (Spring 2027, remote) (Los Angeles, CA / Remote (US))
+- JPMorganChase — Corporate Analyst Development Program Summer Analyst (2027) 🛂 (New York, NY (multiple US))
+- Two Sigma — AI Research Scientist Intern (MS / PhD) (New York, NY)
+- Optiver — Quantitative Research Intern (PhD, Austin) (Austin, TX)
+- Two Sigma — Quantitative Researcher Intern (New York, NY)
+- Optiver — Software Engineer Intern (Austin) (Austin, TX)
+- Optiver — Software Engineer Intern (Chicago) (Chicago, IL)
+- Optiver — Quantitative Intern (Chicago, IL)
+- IMC Trading — Software Engineer Intern (Summer 2027) (Chicago, IL)
+- IMC Trading — Quantitative Research Intern (Summer 2027, BS / MS) (Chicago, IL)
+- IMC Trading — Machine Learning Research Intern (Summer 2027) (Chicago, IL)
+- IMC Trading — Hardware Engineer Intern (Summer 2027) (Chicago, IL)
+- IMC Trading — Quantitative Trader Intern (Summer 2027) (Chicago, IL)
+- Susquehanna — Operations Intern (Summer 2027, June start) (Bala Cynwyd, PA)
+- GE Appliances — Software Engineering Co-op (Spring 2027) (Louisville, KY)
+- Dedalus Labs — Systems Engineer / Product Manager Intern (Summer 2027) (San Francisco, CA)
+- Rippling — Software Engineer Intern, Backend / Full Stack / ML (Winter 2027) (San Francisco, CA / New York, NY / Seatt)
+- CTGT — Software Engineering Intern / Research Intern, Interpretability (Summer 2027) (San Francisco, CA)
+- Virtu Financial — Quantitative Researcher Intern (2027, Undergrad) (New York, NY)
+- Medpace — Feasibility Informatics Intern / Co-op (Spring 2027) (Cincinnati, OH)
+- Amazon — Operations Finance Rotational Program Intern 🛂 (Seattle, WA / Arlington, VA)
+- Delta Air Lines — Reservations Co-op (Spring 2027, data analytics / process improvement) (Atlanta, GA)
+- Midmark — Firmware Engineering Co-op (Spring 2027) (Versailles, OH)
+- JPMorganChase — Markets Summer Analyst (2027, Sales / Trading / Structuring / Digital Markets) 🛂 (New York, NY (multiple US))
+- JPMorganChase — Commercial & Investment Bank Innovation Development Summer Analyst, Product Track (2027) 🛂 (Chicago, IL (multiple US))
+- Affinius Capital — Data Scientist Intern (San Antonio, TX)
+- Circleback — Software Engineering Intern (Summer 2027) 🛂 (San Francisco, CA)
+- StepStone Group — Private Equity Infrastructure & Real Assets Summer Analyst 🛂 (New York, NY)
+- Voloridge Investment Management — Quantitative Developer Intern (2027) (Jupiter, FL)
+- GE Appliances — Digital Technology Intern (Spring 2027) (Louisville, KY)
+- D. E. Shaw — Software Developer Intern (New York, NY)
+- D. E. Shaw — Quantitative Analyst Intern (New York, NY)
+- D. E. Shaw — Quantitative Analyst Intern (PhD) (New York, NY)
+- D. E. Shaw — Systems Engineering Intern (New York, NY)
+- BNP Paribas — Summer Analyst, Global Markets Sales (Boston, MA)
+- Epic — Software Developer Intern ⏳ (Verona, WI)
+- Wipfli — ERP Tech Consulting Intern (Milwaukee, WI (multiple US))
+- Walleye Capital — Quant Developer Intern (Boston, MA)
+- Susquehanna — Trading System Engineering Intern 🇺🇸 (Bala Cynwyd, PA)
+- Kudu Dynamics — Software Engineer Intern (1) 🇺🇸 (Chantilly, VA)
+- Kudu Dynamics — Software Engineer Intern (2) 🇺🇸 (Chantilly, VA)
+- Kudu Dynamics — Software Engineer Intern (3) 🇺🇸 (Chantilly, VA)
+- Cubist Systematic Strategies — Quantitative Developer Intern (New York, NY)
+- Nash — Full Stack Engineering Intern 🇺🇸 ⏳ (San Francisco, CA)
+- Trata — Research Scientist Intern ⏳ (San Francisco, CA / New York, NY)
+- Naive — Software Engineer Intern 🇺🇸 ⏳ (San Francisco, CA / Remote (US))
+- Paragon — Forward Deployed Engineer Intern 🇺🇸 (San Francisco, CA)
+- DimeHealth AI — Forward Deployed Engineering Intern ⏳ (New York, NY)
+- CACI — Early Career NASA Spacecraft Data Services Web Software Developer (Houston, TX)
+
+Closed 12:
+
+- Skydio — Manufacturing Software Engineer Intern - Winter 2027 14 Oct
+- True Anomaly — Propulsion Engineer I (New Grad) 21 Oct
+- Applied Intuition — Research Intern, RL for Self-Driving
+- Applied Intuition — Research Intern, 3D Vision &amp; Generation
+- Applied Intuition — Research Engineer - New Grad (2027) 14 Aug
+- Base Power — Firmware Engineering Intern 14 Sep
+- Base Power — Software Engineering Intern 14 Sep
+- IMC Trading — Hardware Machine Learning PhD Research Internship 23 Sep
+- Zipline — Marketing Intern, Summer 2027
+- Muonspace — International Business Development Intern (Summer 2027) 28 Sep
+- Gusto — Software Engineer Internship (Summer 2027) 30 Nov
+- Rocket Lab — Mechanical Engineer II, Neutron Avionics
+
+Trimmed 60 stale wide-net rows.
+
 ## 2026-12-06
 
 Added 60:
