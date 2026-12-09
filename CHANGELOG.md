@@ -1,5 +1,102 @@
 # Changelog
 
+## 2026-12-09
+
+Added 74:
+
+- Zoox — UX Researcher Intern, Rider Experience [Summer 2027] (Foster City, CA)
+- Planet Labs — Intern, Spacecraft Systems Engineer (San Francisco, CA)
+- Planet Labs — Intern, Spacecraft Systems Engineering (San Francisco, CA)
+- Base Power — Supplier Industrialization Engineering Intern (Austin, TX)
+- MongoDB — 2027 - AI and People Transformation Intern, NYC (New York City)
+- MongoDB — 2027 - Finance Intern, San Francisco (San Francisco)
+- Lucidmotors — Intern, AI Strategy and Governance, Summer 2027 (Newark, CA)
+- Lucidmotors — Intern, AI Strategy and Value Realization, Summer 2027 (Newark, CA)
+- Lucidmotors — Supply Chain Intern - Business Operations, Summer 2027 (Southfield, MI)
+- DV Trading — Accounting Intern - Summer 2027 (Chicago)
+- MongoDB — 2027 - Tax Intern, New York City (New York City)
+- Lucidmotors — Intern, IT AI Engineering, Summer 2027 (Newark, CA)
+- Lucidmotors — Intern, Supplier Industrialization Engineer, Summer 2027 (Southfield, MI)
+- Mercury — Software Engineering Intern - Summer 2027 (New York, NY or San Francisco, CA)
+- Boston Scientific — Cardiology Commercial Leadership Development Program (Maple Grove, MN)
+- Savannah River Nuclear Solutions — Summer Intern - PPOP Analytical Laboratories (Aiken, SC)
+- Lawrence Livermore National Laboratory — Nuclear and Chemical Sciences Division Graduate Intern - Summer 2027 (Livermore, CA)
+- Truist — 2027 Truist Asset Finance - Real Estate Investment Banking - Summer Analyst Program (Internship) (Atlanta, GA)
+- Piper Sandler — Campus Recruiting - 2027 Investment Banking Analyst – Debt Capital Markets (New York, NY)
+- Citi — Banking - Investment Banking Shareholder Advisory &amp; Activism Defense, Full Time Analyst, New York - USA, 2027 (New York, NY)
+- Shell — Shell Graduate Program 2027 - United States (Norco, LA)
+- The Voleon Group — Operations Associate (University Hire) (Berkeley, CA)
+- Force Factor — Leadership Development Program 2027 (Boston, MA)
+- NVIDIA — Product Management MBA Intern, Nemotron - Summer 2027 (Santa Clara, CA)
+- Lucid Motors — Intern, AI Strategy and Value Realization, Summer 2027 (Newark, CA)
+- AstraZeneca — Research and Development (R&amp;D) Graduate programme – Bioscience – US - Cambridge, MA (Cambridge, MA)
+- Engtal — Sales Executive (2027 Graduate Program) (Chicago, IL)
+- BNY — 2027 BNY Summer Internship Program – Client Coverage (Berwyn, PA) (Berwyn, PA)
+- Cargill — Corporate Strategy Analyst Intern 2027 (Wayzata, MN)
+- Enterprise — Sales Management Trainee Intern (Charlottesville, VA)
+- Evonik — Evonik Rotation Program - Early Career Engineers (Lafayette, IN)
+- Sanofi — Manager Commercial Graduate Program Vaccines (Cambridge, MA)
+- Tactile Medical — Business Process Analyst Intern (Minneapolis, MN)
+- Saint Luke's — RN Residency - Saint Luke's Plaza - Spring 2027 Graduates (Kansas City, MO)
+- Alvarez &amp; Marsal — Intern, Global Transaction Tax - Summer 2027 (Miami, FL)
+- ACCA Careers — Audit Internship, Summer 2028 (Bozeman, MT)
+- BNP Paribas — 2027 - Summer Associate Internship – Global Banking, Corporate Finance (New York, NY)
+- Whirlpool Corporation — Global Supply Chain Leadership Development Program (GSCLDP) - Full Time (Benton Harbor, MI)
+- Axon — Leadership Development Program 2027 (Boston, MA)
+- CNH — IT Salesforce CRM Business Analytics Intern (New Holland, PA)
+- Trane Technologies — 2027 Information Technology Intern (Minneapolis, MN)
+- Deutsche Bank — Deutsche Bank Graduate Programme - Technology, Data and Innovation (TDI) – Cary 2027 (Cary, NC)
+- Boston Consulting Group (BCG) — Associate, Short Lead Time Campus, Great Lakes (Chicago, IL)
+- Nominal — Mission Dev Engineer - New Grad (Summer 2027) (New York, NY)
+- Ryan — Summer 2027 Intern, State Income/Franchise Tax (Sacramento, CA)
+- BDO USA — Tax Intern, Transfer Pricing - Summer 2027 (Boston) (Boston, MA)
+- Ryan — Summer 2027 Intern, Abandoned and Unclaimed Property Consulting (Boston, MA)
+- Lincoln International — 2028 Summer Analyst Intern | M&amp;A (Chicago, IL)
+- State of Missouri — GCO Summer Internship - 5050500 (Jefferson City, MO)
+- Ericsson — Technology and AI Intern (Plano, TX)
+- Wipfli — Audit Internship- Summer 2028 (Eau Claire, WI)
+- Voya Investment Management — IM Entry Level Analyst Program: Alternative Fund Tax Analyst (New York, NY)
+- Navy Federal Credit Union — Summer Associate Internship (Consumer Lending Experience Management) (Pensacola, FL)
+- Roche — 2027 Summer Intern - S&amp;OE Digital Excellence (Tucson, AZ)
+- Metro Vein Centers — Early-Career Physician Apprentice Program — Outpatient Vein Care (Full Paid Training Provided) (Detroit, MI)
+- GSI Environmental Inc. — Summer 2027 Internship (Missoula, MT)
+- Sandisk — Bachelors - Finance &amp; Accounting Rotation Program (2027 New College Graduates) (Milpitas, CA)
+- Avient Corporation — Marketing Associate - 2027 Leadership Development Program (Avon Lake, OH)
+- Day One Partners — Talent Partner (New Grad) - January Start Date (Los Angeles, CA)
+- Susquehanna — Quantitative Systematic Trading Intern (PhD, Summer 2027) (New York, NY)
+- Susquehanna — Quantitative Systematic Trading Intern (Master's, Summer 2027) (New York, NY)
+- Google — Software Engineering Intern, BS (Summer 2027) (Mountain View, CA (multiple US))
+- Uber — Software Engineering Intern (Summer 2027, Uber Career Prep) (San Francisco, CA / Seattle, WA / Sunnyv)
+- Western Digital — Software Engineering Intern (Summer 2027) (San Jose, CA)
+- Chicago Trading Company — Quant Trading Intern (Summer 2027) (Chicago, IL)
+- Kearney & Company — IT Audit Intern (Summer 2027) 🇺🇸 (Alexandria, VA (remote))
+- Second Order Effects — Electrical Engineering Intern (Summer 2027) (El Segundo, CA / Redmond, WA)
+- The Trade Desk — Software Engineering Intern (North America, Summer 2027) (Denver, CO (multiple US))
+- Unison (GE Aerospace) — Engineering Intern (Summer 2027) 🛂 🇺🇸 (Jacksonville, FL)
+- Five Rings — Software Developer Intern (Summer 2027) (New York, NY)
+- Five Rings — Quantitative Trader Intern (Summer 2027) (New York, NY)
+- Old Mission — Software Engineer Intern (Summer 2027, June Start) (Chicago, IL)
+- Akuna Capital — Software Engineer Intern (Summer 2027, Python / C++ / Full Stack / C# .NET) (Chicago, IL)
+- BAE Systems — Software Engineering Intern I (Summer 2027) 🇺🇸 (Nashua, NH)
+
+Closed 13:
+
+- Muonspace — GNC Hardware Engineering Intern (Summer 2027) 29 Sep
+- Muonspace — Security Engineering Intern (Summer 2027) 12 Nov
+- Appian — Associate Consultant Intern
+- Zipline — Commercial Marketplace Strategy and Operations Intern (Spring 2027) 2 Sep
+- MongoDB — 2027 - AI and People Transformation Intern, NYC 19 Nov
+- MongoDB — 2027 - Finance Intern, San Francisco 20 Nov
+- Figma — Data Engineer Intern (2027) 23 Sep
+- Pinterest — Machine Learning Intern 2027 (Toronto) 1 Oct
+- MongoDB — 2027 - Tax Intern, New York City 19 Nov
+- IMC Trading — Software Engineer Intern (Summer 2027) via tracker: sndsh404
+- IMC Trading — Hardware Engineer Intern (Summer 2027) via tracker: sndsh404
+- IMC Trading — Quantitative Trader Intern (Summer 2027) via tracker: sndsh404
+- Voloridge Investment Management — Quantitative Developer Intern (2027) via tracker: sndsh404
+
+Trimmed 60 stale wide-net rows.
+
 ## 2026-12-08
 
 Added 68:
