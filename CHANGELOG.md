@@ -1,5 +1,101 @@
 # Changelog
 
+## 2026-12-11
+
+Added 70:
+
+- Roblox — [2027] Data Scientist - PhD Early Career - Economy (San Mateo, CA, United States)
+- Lucidmotors — Intern, ADAS Product Benchmarking & Analytics, Summer 2027 (Newark, CA)
+- Dropbox — Global Collections Analyst Intern (Remote - Ireland)
+- Planet Labs — Intern, Content Marketing (Customer Storytelling) (San Francisco, CA)
+- Planet Labs — Intern, Finance & Accounting (San Francisco, CA)
+- Planet Labs — Intern, Financial Planning & Analysis (San Francisco, CA)
+- Anduril — Leadership Development Partner, Manufacturing Operations (Ashville, Ohio, United States)
+- Anduril — Leadership Development Specialist, Manufacturing Operations (Ashville, Ohio, United States)
+- Planet Labs — Intern, Software Engineer - Enterprise AI (San Francisco, CA)
+- Hermeus — Avionics Manufacturing Engineering Intern - Spring 2027 (Atlanta, GA)
+- Johns Hopkins Applied Physics Laboratory — 2027 Internship - Business Analyst (Laurel, MD)
+- Health Care Service Corporation — Early Careers - Customer Service Business Analyst Intern (Chicago, IL)
+- Salesforce — Summer 2027 Intern - Q2C Innovation (Indianapolis, IN)
+- Iridium — Business Systems Internship – Summer 2027 (Chandler, AZ)
+- Nissan Motor Corporation — Finance Transformation Intern - Summer 2027 - Franklin, TN (Franklin, TN)
+- Arconic — Business Systems Analyst Intern (Massena, NY)
+- iCapital — Fund Finance - Summer 2027 Intern (New York, NY)
+- Avient Corporation — Technology Leadership Associate - 2027 Leadership Development Program Ph.D. (Avon Lake, OH)
+- Nasdaq — Business Analyst Intern - 2027 Summer Internship (Atlanta, GA)
+- CGI — Business Analyst Intern – Summer Internship Program (Plymouth Meeting, PA)
+- Mercury Systems — 2027 Information &amp; Engineering Systems Intern (Andover, MA)
+- Engtal — Sales Executive (2027 Graduate Program) (Chicago, IL)
+- YETI — Technology Business Analyst Intern (Austin, TX)
+- WebstaurantStore — 2027 Technical Business Analyst Summer Internship (Lititz, PA)
+- AstraZeneca — Research and Development (R&amp;D) Graduate programme – Bioscience – US - Gaithersburg, MD (Gaithersburg, MD)
+- Union Tank Car Company - UTLX — Business Analyst Intern (Chicago, IL)
+- Waters Corporation — Finance Intern, Finance Transformation (Milford, MA)
+- BioMed Realty — Internship - Business Transformation, San Diego (Summer 2027) (San Diego, CA)
+- Momentum — 2027 Launch Graduate Program: FP&amp;A Analyst (Dallas, TX)
+- Autoliv — Business Analyst / PMO Intern (Auburn Hills, MI)
+- Veradigm® — Business Analyst Intern (Raleigh, NC)
+- ICE — Summer Internship Program 2027 - Professional Services Intern (Jacksonville, FL)
+- ION — Rotational Analyst, 2027 Leadership Development Program, Chicago (Chicago, IL)
+- WSFS Bank — 2027 Summer Internship - Business Systems Analyst (Philadelphia, PA)
+- SouthState Bank — Summer 2027 Digital Banking Intern (Remote) (Winter Haven, FL)
+- Kearney & Company — IT Audit Intern (Summer 2027) 🇺🇸 (Alexandria, VA (remote))
+- Arrowstreet Capital — Quantitative Researcher Intern (Boston, MA)
+- Arrowstreet Capital — Quantitative Developer Intern (Boston, MA)
+- Palantir — Software Engineer Intern (Summer 2027, grad 2028) (New York, NY (multiple US))
+- Palantir — Software Engineer Intern, Infrastructure (Summer 2027, grad 2028) (New York, NY (multiple US))
+- Palantir — Software Engineer Intern, Production Infrastructure (Summer 2027, grad 2028) (New York, NY (multiple US))
+- Palantir — Software Engineer Intern, Defense Tech (Summer 2027, grad 2028) (Washington, DC (multiple US))
+- Palantir — Year at Palantir, Forward Deployed Software Engineer Intern ⏳ (New York, NY (multiple US))
+- LA-Tech.org — Technical Intern, Software / Cyber / AI (Spring 2027, remote) (Los Angeles, CA / Remote (US))
+- JPMorganChase — Corporate Analyst Development Program Summer Analyst (2027) 🛂 (New York, NY (multiple US))
+- Two Sigma — AI Research Scientist Intern (MS / PhD) (New York, NY)
+- Optiver — Quantitative Research Intern (PhD, Austin) (Austin, TX)
+- Two Sigma — Quantitative Researcher Intern (New York, NY)
+- Optiver — Software Engineer Intern (Austin) (Austin, TX)
+- Optiver — Software Engineer Intern (Chicago) (Chicago, IL)
+- Optiver — Quantitative Intern (Chicago, IL)
+- IMC Trading — Software Engineer Intern (Summer 2027) (Chicago, IL)
+- IMC Trading — Quantitative Research Intern (Summer 2027, BS / MS) (Chicago, IL)
+- IMC Trading — Machine Learning Research Intern (Summer 2027) (Chicago, IL)
+- IMC Trading — Hardware Engineer Intern (Summer 2027) (Chicago, IL)
+- IMC Trading — Quantitative Trader Intern (Summer 2027) (Chicago, IL)
+- Susquehanna — Operations Intern (Summer 2027, June start) (Bala Cynwyd, PA)
+- GE Appliances — Software Engineering Co-op (Spring 2027) (Louisville, KY)
+- Dedalus Labs — Systems Engineer / Product Manager Intern (Summer 2027) (San Francisco, CA)
+- Rippling — Software Engineer Intern, Backend / Full Stack / ML (Winter 2027) (San Francisco, CA / New York, NY / Seatt)
+- CTGT — Software Engineering Intern / Research Intern, Interpretability (Summer 2027) (San Francisco, CA)
+- Virtu Financial — Quantitative Researcher Intern (2027, Undergrad) (New York, NY)
+- Midmark — Firmware Engineering Co-op (Spring 2027) (Versailles, OH)
+- Affinius Capital — Data Scientist Intern (San Antonio, TX)
+- Circleback — Software Engineering Intern (Summer 2027) 🛂 (San Francisco, CA)
+- GE Appliances — Digital Technology Intern (Spring 2027) (Louisville, KY)
+- D. E. Shaw — Software Developer Intern (New York, NY)
+- D. E. Shaw — Quantitative Analyst Intern (New York, NY)
+- D. E. Shaw — Quantitative Analyst Intern (PhD) (New York, NY)
+- D. E. Shaw — Systems Engineering Intern (New York, NY)
+
+Closed 16:
+
+- Zipline — Maps Intern, Summer 2027 Aug 28
+- Zipline — Maps Intern (Spring 2027) 28 Aug
+- Zipline — Aerodynamics Intern (Spring 2027) 19 Aug
+- Zipline — Controls Engineer Intern (Spring 2027) 19 Aug
+- Zipline — Global Supply Management Intern (Spring 2027) 18 Aug
+- Applied Intuition — Embedded Test Engineer - New Grad (December 2026) 14 Aug
+- Zipline — Zip Motion Planning Intern (Summer 2027) 30 Sep
+- Muonspace — GNC Software Engineering Intern (Summer 2027) 29 Sep
+- Figma — PhD Intern, Software Engineer - Graphics (2027) 13 Oct
+- Coinbase — Product Design Intern 8 Sep
+- Zoox — Program Manager Intern [Summer 2027] 6 Nov
+- SpaceX — Business Analyst, Starlink Growth
+- Applied Intuition — Build &amp; Release Engineer, New Grad Dec 2026 Aug 25
+- Applied Intuition — OTA / Cloud Validation Engineer, New Grad Aug 25
+- Applied Intuition — UX Test Engineer, New Grad Aug 25
+- Skydio — Software Engineer Intern (Fall 2026 / Winter 2027) via tracker: sndsh404
+
+Trimmed 60 stale wide-net rows.
+
 ## 2026-12-10
 
 Added 65:
