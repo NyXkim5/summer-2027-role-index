@@ -1,5 +1,96 @@
 # Changelog
 
+## 2026-12-12
+
+Added 71:
+
+- Truveta — ML PhD Intern - LLMs & Generative AI (Seattle, WA)
+- SpaceX — New Graduate Software Engineer (Starshield) (Hawthorne, CA)
+- Rocket Lab — Flight Software Intern Summer 2027 (Long Beach, CA)
+- Base Power — Hardware Engineering Intern (San Carlos, CA)
+- Base Power — Electrical Engineering Intern (San Carlos, CA)
+- Robinhood — Financial Reporting Intern (Summer 2027) (Menlo Park, CA)
+- Planet Labs — Intern, Finance & Accounting (San Francisco, CA)
+- Planet Labs — Intern, Space Operations - Collection Planning (San Francisco, CA)
+- Redwoodmaterials — Power Systems Intern (San Francisco, California, United States)
+- Affirm — Social Media Specialist - Community, Early Career (SF) (San Francisco, California, United States)
+- Pinterest — Product Manager Intern 2027 (USA) (San Francisco, CA, US)
+- Plante Moran — 2028 PMCF Investment Banking Summer Analyst (Southfield, MI)
+- BDO USA — Assurance Intern - Summer 2027 (Norfolk) (Norfolk, VA)
+- Financial Technology Partners / FT Partners — 2027 July Strategic Insights Full Time Analyst (San Francisco) (San Francisco, CA)
+- Voya Investment Management — IM Entry Level Analyst Program-Jr. Portfolio Analyst (Atlanta, GA)
+- Lawrence Livermore National Laboratory — Business Systems Analyst Undergraduate Intern - 2027 (Livermore, CA)
+- Mercury Systems — 2027 IT Business Systems Intern (Andover, MA)
+- Georgia-Pacific LLC — Associate Intern - Strategy and Business Development (Summer 2027) (Atlanta, GA)
+- Nissan Motor Corporation — Pricing and Cross Car Line Analytics Intern - Franklin, TN - Summer 2027 (Franklin, TN)
+- Ryan — Summer 2027 Severance Tax Consulting Intern - Houston, TX (Houston, TX)
+- Pacific Northwest National Laboratory — NSIP Masters Intern - Nuclear, Chemical, &amp; Biological Technology (Seattle, WA)
+- DMA - DuCharme, McMillen &amp; Associates, Inc. — Transaction Tax Intern - Summer 2027 (Phoenix, AZ)
+- MIT Lincoln Laboratory — Optical &amp; Quantum Communications Intern (Summer 2027) - Group 67 (Lexington, MA)
+- Alvarez &amp; Marsal — Intern, Disputes and Investigations - Denver Summer 2027 (Denver, CO)
+- Commonwealth Fusion Systems — Intern - Business Strategy - Summer 2027 (Devens, MA)
+- WTW — Early Careers: Intern conversion: Integrated &amp; Global Solutions Analyst 2027 (New York, NY)
+- Tigris Fulfillment Partners — Business Analyst Intern (Atlanta Metropolitan Area)
+- JPMorganChase — 2027 Focused Analytics Solutions Team (FAST) Intern Associate Program - Analytics Solutions (Columbus, OH)
+- Lockton — Summer 2027 Transaction Liability Internship (New York, NY)
+- Piper Sandler — 2027 Campus Recruiting - Investment Banking Summer Associate - Charlotte (Charlotte, NC)
+- Martin Marietta — Intern, Corporate Tax Group (Summer 2027) (Raleigh, NC)
+- DENSO in North America — DENSO Summer 2027 Internship Opportunities (Southfield, MI)
+- NXP Semiconductors — Field Applications Engineer (FAE) Intern - Summer 2027 (Austin, TX)
+- Ally — Summer 2027 Internship – Auto Finance: Business Systems Management (Detroit, MI)
+- Dairyland Power Cooperative — Intern, Business Analyst (On-Site, La Crosse, WI) (La Crosse, WI)
+- Marvell Technology — Business Analyst Intern, BS - Summer 2027 (Burlington, VT)
+- Medpace — Strategy and Insights Intern - Summer 2027 (Cincinnati, OH)
+- Highland Hospital of Rochester NY — ASPN I-ED Nurse Residency Program - May and August 2027 grads (Rochester, NY)
+- Savannah River Nuclear Solutions — Summer Intern - PPOP Analytical Laboratories (Aiken, SC)
+- Lawrence Livermore National Laboratory — Nuclear and Chemical Sciences Division Graduate Intern - Summer 2027 (Livermore, CA)
+- Truist — 2027 Truist Asset Finance - Real Estate Investment Banking - Summer Analyst Program (Internship) (Atlanta, GA)
+- Northwestern Mutual — College Financial Representative Internship [Summer 2027] (St Louis, MO)
+- Nestlé — 2027 Science &amp; Analytical Internship (Marysville, OH)
+- Piper Sandler — Campus Recruiting - 2027 Investment Banking Analyst – Debt Capital Markets (New York, NY)
+- Shell — Shell Graduate Program 2027 - United States (Norco, LA)
+- The Voleon Group — Operations Associate (University Hire) (Berkeley, CA)
+- Force Factor — Leadership Development Program 2027 (Boston, MA)
+- Force Factor — Leadership Development Program - MBA Associate (Boston, MA)
+- LPL Financial — New Grad Summer 2027 - Financial Service Professional (Fort Mill) (Fort Mill, SC)
+- Nevada Gold Mines — Nevada Gold Mines - 2027 Summer Intern Program (Elko, NV)
+- NC Office of State Human Resources — R&amp;D Analytical Chemistry Intern – PFAS Research (Wake County, NC)
+- BDO USA — Tax Intern, Transfer Pricing - Summer 2027 (Dallas) (Dallas, TX)
+- Advantage Solutions — Daymon Business Analyst Intern (San Antonio, TX)
+- Old Mission — ETF Sales Trader - 2027 Graduate Program (August Start) (New York, NY)
+- Lazard — 2028 Summer Analyst - Charlotte Technology (Charlotte, NC)
+- Lazard — 2028 Summer Analyst - New York M&amp;A / Restructuring Generalist (New York, United States)
+- Cargill — Corporate Strategy Analyst Intern 2027 (Wayzata, MN)
+- Enterprise — Sales Management Trainee Intern (Charlottesville, VA)
+- ICE — Summer Internship Program 2027 - Integration Intern (Jacksonville, FL)
+- Sanofi — Manager Commercial Graduate Program Vaccines (Cambridge, MA)
+- LewisGale Regional Health System — New Grad RN Residency (Pulaski, VA)
+- Saint Luke's — RN Residency - Saint Luke's South - Spring 2027 Graduates (Overland Park, KS)
+- Kearney & Company — IT Audit Intern (Summer 2027) 🇺🇸 (Alexandria, VA (remote))
+- Arrowstreet Capital — Quantitative Researcher Intern (Boston, MA)
+- Arrowstreet Capital — Quantitative Developer Intern (Boston, MA)
+- Two Sigma — AI Research Scientist Intern (MS / PhD) (New York, NY)
+- Optiver — Quantitative Research Intern (PhD, Austin) (Austin, TX)
+- Two Sigma — Quantitative Researcher Intern (New York, NY)
+- Optiver — Software Engineer Intern (Austin) (Austin, TX)
+- Optiver — Software Engineer Intern (Chicago) (Chicago, IL)
+- Optiver — Quantitative Intern (Chicago, IL)
+
+Closed 10:
+
+- Applied Intuition — Software Integration Engineer - New Grad (2027) 14 Aug
+- Zipline — Strategic Finance Intern, Spring 2027 Aug 31
+- Vast — Emerging Talent - Electrical Engineering Internship 10 Sep
+- Rocket Lab — Government Operations Intern Summer 2027 2 Oct
+- Anduril — 2027 Finance Data Analyst Intern 20 Oct
+- Together AI — Growth Marketing Intern (Summer 2027) 22 Oct
+- Figma — Early Career, Inside Sales Representative (2027) 11 Oct
+- IMC Trading — Software Engineer Intern (Summer 2027) via tracker: sndsh404
+- IMC Trading — Hardware Engineer Intern (Summer 2027) via tracker: sndsh404
+- IMC Trading — Quantitative Trader Intern (Summer 2027) via tracker: sndsh404
+
+Trimmed 60 stale wide-net rows.
+
 ## 2026-12-11
 
 Added 70:
