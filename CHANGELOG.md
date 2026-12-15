@@ -1,5 +1,93 @@
 # Changelog
 
+## 2026-12-15
+
+Added 63:
+
+- Skydio — Camera Systems Engineering Intern - Summer 2027 (San Mateo, California, United States)
+- Skydio — Wireless Software Engineer Intern - Summer 2027 (San Mateo, California, United States)
+- Anduril — 2027 Operational Support Specialist Intern (Quincy, Massachusetts, United States)
+- Howden — Early Careers Program - Korean Practice (New York City Metropolitan Area)
+- Piedmont HealthCare — RN Residency Spring 2027 - Piedmont Augusta (Augusta, GA)
+- Vertiv — Human Resources Leadership Development Program (2027) (Westerville, OH)
+- Adobe — 2027 MBA University Graduate - Product Manager (New York, NY)
+- Kearney & Company — IT Audit Intern (Summer 2027) 🇺🇸 (Alexandria, VA (remote))
+- Arrowstreet Capital — Quantitative Researcher Intern (Boston, MA)
+- Arrowstreet Capital — Quantitative Developer Intern (Boston, MA)
+- Palantir — Software Engineer Intern, Production Infrastructure (Summer 2027, grad 2028) (New York, NY (multiple US))
+- Palantir — Software Engineer Intern, Defense Tech (Summer 2027, grad 2028) (Washington, DC (multiple US))
+- Palantir — Year at Palantir, Forward Deployed Software Engineer Intern ⏳ (New York, NY (multiple US))
+- LA-Tech.org — Technical Intern, Software / Cyber / AI (Spring 2027, remote) (Los Angeles, CA / Remote (US))
+- JPMorganChase — Corporate Analyst Development Program Summer Analyst (2027) 🛂 (New York, NY (multiple US))
+- Two Sigma — AI Research Scientist Intern (MS / PhD) (New York, NY)
+- Optiver — Quantitative Research Intern (PhD, Austin) (Austin, TX)
+- Two Sigma — Quantitative Researcher Intern (New York, NY)
+- Optiver — Software Engineer Intern (Austin) (Austin, TX)
+- Optiver — Software Engineer Intern (Chicago) (Chicago, IL)
+- Optiver — Quantitative Intern (Chicago, IL)
+- IMC Trading — Software Engineer Intern (Summer 2027) (Chicago, IL)
+- IMC Trading — Quantitative Research Intern (Summer 2027, BS / MS) (Chicago, IL)
+- IMC Trading — Machine Learning Research Intern (Summer 2027) (Chicago, IL)
+- IMC Trading — Hardware Engineer Intern (Summer 2027) (Chicago, IL)
+- IMC Trading — Quantitative Trader Intern (Summer 2027) (Chicago, IL)
+- Susquehanna — Operations Intern (Summer 2027, June start) (Bala Cynwyd, PA)
+- GE Appliances — Software Engineering Co-op (Spring 2027) (Louisville, KY)
+- Dedalus Labs — Systems Engineer / Product Manager Intern (Summer 2027) (San Francisco, CA)
+- Rippling — Software Engineer Intern, Backend / Full Stack / ML (Winter 2027) (San Francisco, CA / New York, NY / Seatt)
+- CTGT — Software Engineering Intern / Research Intern, Interpretability (Summer 2027) (San Francisco, CA)
+- Virtu Financial — Quantitative Researcher Intern (2027, Undergrad) (New York, NY)
+- Midmark — Firmware Engineering Co-op (Spring 2027) (Versailles, OH)
+- Affinius Capital — Data Scientist Intern (San Antonio, TX)
+- Circleback — Software Engineering Intern (Summer 2027) 🛂 (San Francisco, CA)
+- GE Appliances — Digital Technology Intern (Spring 2027) (Louisville, KY)
+- D. E. Shaw — Software Developer Intern (New York, NY)
+- D. E. Shaw — Quantitative Analyst Intern (New York, NY)
+- D. E. Shaw — Quantitative Analyst Intern (PhD) (New York, NY)
+- TikTok — Applied Scientist Intern, Monetization GenAI (PhD, 2027 Start) (San Jose, CA)
+- TikTok — Applied Scientist Intern, Monetization Technology (PhD, 2027 Start) (San Jose, CA)
+- TikTok — Research Scientist Intern, E-commerce Recommendation LLM (PhD, 2027 Start) (San Jose, CA / Seattle, WA)
+- Citi — Services Summer Analyst (2027, grad Dec 2027 – May 2028) 🛂 (New York, NY)
+- Aquatic Capital — Software Engineer Intern (Summer 2027) (Chicago, IL)
+- Aquatic Capital — Quantitative Researcher Intern (Summer 2027) (Chicago, IL)
+- Ellipsis Labs — Software Engineer Intern (Summer 2027) (New York, NY)
+- BlackRock — Summer Internship Program, AMERS (all tracks) (New York, NY (multiple US))
+- JPMorganChase — Asset & Wealth Management Risk Summer Analyst (2027) 🛂 (Columbus, OH (multiple US))
+- D. E. Shaw — Systems Engineering Intern (New York, NY)
+- Susquehanna — Macro Analyst Intern (Summer 2027, June start) 🛂 (New York, NY)
+- Baird — Equity Research Analyst Intern 🛂 (Milwaukee, WI)
+- LufCo — Summer Intern (CS / Software / Engineering) 🇺🇸 (Aberdeen, MD)
+- CloudFit Software — Future Intern, Early Interest (Summer 2027, Software / AI/ML / Cyber) 🇺🇸 (Lynchburg, VA)
+- Susquehanna — Quantitative Strategy Developer Intern (Summer 2027, June start) (Bala Cynwyd, PA)
+- BNP Paribas — Summer Analyst, Global Markets Sales (Boston, MA)
+- BNP Paribas — Summer Analyst, Corporate Functions Operations (Jersey City, NJ)
+- Epic — Software Developer Intern ⏳ (Verona, WI)
+- Wipfli — ERP Tech Consulting Intern (Milwaukee, WI (multiple US))
+- Cargill — Operations Management Intern (Minneapolis, MN (multiple US))
+- Walleye Capital — Quant Developer Intern (Boston, MA)
+- Susquehanna — Trading System Engineering Intern 🇺🇸 (Bala Cynwyd, PA)
+- Kudu Dynamics — Software Engineer Intern (1) 🇺🇸 (Chantilly, VA)
+- Kudu Dynamics — Software Engineer Intern (2) 🇺🇸 (Chantilly, VA)
+
+Closed 15:
+
+- Skydio — Embedded Software Engineer Intern - Winter 2027 23 Oct
+- Astranis — Environmental Test Engineer Intern (Winter 2027) 18 Sep
+- Zipline — Droid Autonomy Intern (Summer 2027) 23 Sep
+- Astranis — Antenna Intern (Winter 2027) 23 Sep
+- Muonspace — Junior Help Desk Intern (Summer 2027) 23 Sep
+- Rocket Lab — Ground Systems Engineering Intern Spring 2027 12 Oct
+- Samsara — Product Design (Mechanical Engineering) Co-Op 15 Nov
+- SpaceX — Business Analyst, Customer Success
+- Rocket Lab — Supply Chain Intern 5 Oct
+- Together AI — Technical Writer Intern, Developer Experience (Summer 2027) 26 Oct
+- Mercury — Software Engineering Intern - Summer 2027 8 Dec
+- Coinbase — Accelerations Programs Intern 8 Sep
+- Coinbase — Employee and Workplace Experience Intern 8 Sep
+- Voloridge Investment Management — Quantitative Developer Intern (2027) via tracker: sndsh404
+- Skydio — Software Engineer Intern (Fall 2026 / Winter 2027) via tracker: sndsh404
+
+Trimmed 60 stale wide-net rows.
+
 ## 2026-12-14
 
 Added 60:
