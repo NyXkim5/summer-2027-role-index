@@ -4,6 +4,93 @@
 
 Added 68:
 
+- Skydio — Communications Intern (San Mateo, California, United States)
+- Anduril — 2027 Software Engineer Intern - Connected Warfare (Washington, District of Columbia, United)
+- Ramp — Sales Development Representative | New Grad (New York, NY (HQ))
+- Planet Labs — Intern, Communications (San Francisco, CA)
+- Planet Labs — Intern, Machine Learning & AI (San Francisco, CA)
+- Lucidmotors — Indirect Procurement Intern (Amsterdam, NH)
+- Anduril — 2027 Product Sourcing Engineer Intern (Bellevue, Washington, United States; Cos)
+- Anduril — 2027 New Grad Product Manager (Costa Mesa, California, United States; W)
+- Howden — Early Careers Program - Korean Practice (New York, NY)
+- Molex — 2027 Molex OCG Global Leadership Development Program (Lisle, IL)
+- Xylem — Finance Leadership Development Program (Charlotte, NC)
+- Anduril Industries — 2027 New Grad Product Manager (Washington, DC)
+- JPMorganChase — 2027 Chase Leadership Development Program — Full-Time Analyst (Winter Cohort) Consumer &amp; Community Banking Consumer Bank Financial Product Focused - (NY Metro &amp; Columbus) (New York, NY)
+- Voya Investment Management — IM Entry Level Analyst Program - Equity Research Associate (New York, NY)
+- Avient Corporation — Operational Excellence Specialist - 2027 Leadership Development Program (Avon Lake, OH)
+- West Monroe — 2027 Platforms &amp; Business Consulting Intern (Chicago, IL)
+- Hunt Consolidated, Inc. — IT Business Analyst Intern - Summer 2027 (Dallas, TX)
+- CGI — Business Analyst Intern – Summer Internship Program (New Brunswick, NJ)
+- Boston Scientific — Cardiovascular Commercial Leadership Development Program (Arden Hills, MN)
+- Pacific Northwest National Laboratory — NSIP Masters Intern - Nuclear, Chemical, &amp; Biological Technology (Richland, WA)
+- Johns Hopkins Applied Physics Laboratory — 2027 Internship - Business Analyst (Laurel, MD)
+- Health Care Service Corporation — Early Careers - Customer Service Business Analyst Intern (Chicago, IL)
+- Kearney & Company — IT Audit Intern (Summer 2027) 🇺🇸 (Alexandria, VA (remote))
+- Unison (GE Aerospace) — Engineering Intern (Summer 2027) 🛂 🇺🇸 (Jacksonville, FL)
+- Five Rings — Software Developer Intern (Summer 2027) (New York, NY)
+- Five Rings — Quantitative Trader Intern (Summer 2027) (New York, NY)
+- Old Mission — Software Engineer Intern (Summer 2027, June Start) (Chicago, IL)
+- Akuna Capital — Software Engineer Intern (Summer 2027, Python / C++ / Full Stack / C# .NET) (Chicago, IL)
+- Hudson River Trading — Software Engineering Intern (Summer 2027, C++ / Python) (New York, NY (multiple))
+- BAE Systems — Software Engineering Intern I (Summer 2027) 🇺🇸 (Nashua, NH)
+- Arrowstreet Capital — Quantitative Researcher Intern (Boston, MA)
+- Arrowstreet Capital — Quantitative Developer Intern (Boston, MA)
+- Flow Traders — Quantitative Trading Intern (Summer 2027) (New York, NY)
+- DTCC — Information Technology Intern (2027 Summer) 🛂 (Jersey City, NJ (multiple US))
+- Two Sigma — AI Research Scientist Intern (MS / PhD) (New York, NY)
+- Tower Research Capital — Quantitative Trader Intern (Summer 2027) (New York, NY / Chicago, IL)
+- Tower Research Capital — Quantitative Developer Intern (Summer 2027) (New York, NY / Chicago, IL)
+- Optiver — Quantitative Research Intern (PhD, Austin) (Austin, TX)
+- Optiver — Quantitative Research Intern (PhD, Chicago) (Chicago, IL)
+- Two Sigma — Quantitative Researcher Intern (New York, NY)
+- Optiver — Software Engineer Intern (Austin) (Austin, TX)
+- Optiver — Software Engineer Intern (Chicago) (Chicago, IL)
+- Optiver — Quantitative Intern (Chicago, IL)
+- Susquehanna — Operations Intern (Summer 2027, June start) (Bala Cynwyd, PA)
+- GE Appliances — Software Engineering Co-op (Spring 2027) (Louisville, KY)
+- Medpace — Feasibility Informatics Intern / Co-op (Spring 2027) (Cincinnati, OH)
+- Amazon — Operations Finance Rotational Program Intern 🛂 (Seattle, WA / Arlington, VA)
+- Delta Air Lines — Reservations Co-op (Spring 2027, data analytics / process improvement) (Atlanta, GA)
+- Midmark — Firmware Engineering Co-op (Spring 2027) (Versailles, OH)
+- JPMorganChase — Markets Summer Analyst (2027, Sales / Trading / Structuring / Digital Markets) 🛂 (New York, NY (multiple US))
+- JPMorganChase — Commercial & Investment Bank Innovation Development Summer Analyst, Product Track (2027) 🛂 (Chicago, IL (multiple US))
+- Affinius Capital — Data Scientist Intern (San Antonio, TX)
+- Circleback — Software Engineering Intern (Summer 2027) 🛂 (San Francisco, CA)
+- GE Appliances — Digital Technology Intern (Spring 2027) (Louisville, KY)
+- D. E. Shaw — Software Developer Intern (New York, NY)
+- D. E. Shaw — Quantitative Analyst Intern (New York, NY)
+- D. E. Shaw — Quantitative Analyst Intern (PhD) (New York, NY)
+- D. E. Shaw — Systems Engineering Intern (New York, NY)
+- BNP Paribas — Summer Analyst, Global Markets Sales (Boston, MA)
+- Epic — Software Developer Intern ⏳ (Verona, WI)
+- Wipfli — ERP Tech Consulting Intern (Milwaukee, WI (multiple US))
+- Susquehanna — Trading System Engineering Intern 🇺🇸 (Bala Cynwyd, PA)
+- Kudu Dynamics — Software Engineer Intern (3) 🇺🇸 (Chantilly, VA)
+- Cubist Systematic Strategies — Quantitative Developer Intern (New York, NY)
+- Nash — Full Stack Engineering Intern 🇺🇸 ⏳ (San Francisco, CA)
+- Trata — Research Scientist Intern ⏳ (San Francisco, CA / New York, NY)
+- Naive — Software Engineer Intern 🇺🇸 ⏳ (San Francisco, CA / Remote (US))
+- Paragon — Forward Deployed Engineer Intern 🇺🇸 (San Francisco, CA)
+
+Closed 9:
+
+- Saronic — Forward Deployed Engineer Intern (Summer 2027) 9 Sep
+- Anduril — Winter 2027 Manufacturing Engineer Co-op 15 Sep
+- Anduril — Winter 2027 Systems Engineer Co-op 15 Sep
+- Zipline — Commercial Marketplace Strategy and Operations Intern (Summer 2027) 15 Sep
+- Saronic — Supply Chain Intern (Summer 2027) 26 Sep
+- Pinterest — Strategy &amp; Operations Intern 2027 (USA) 6 Nov
+- Ramp — Software Engineering Intern, iOS 24 Sep
+- MongoDB — 2027 - Software Engineering Intern, AMER 23 Oct
+- Pinterest — Content Enablement Intern 2027 (USA) 4 Nov
+
+Trimmed 60 stale wide-net rows.
+
+## 2026-12-16
+
+Added 68:
+
 - Roblox — [2027] Engine Software Engineer, Early Career (San Mateo, CA, United States)
 - Roblox — [2027] Frontend Software Engineer, Early Career (San Mateo, CA, United States)
 - Roblox — [2027] Security Software Engineer, Early Career (San Mateo, CA, United States)
