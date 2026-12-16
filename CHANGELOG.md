@@ -1,5 +1,100 @@
 # Changelog
 
+## 2026-12-16
+
+Added 68:
+
+- Roblox — [2027] Engine Software Engineer, Early Career (San Mateo, CA, United States)
+- Roblox — [2027] Frontend Software Engineer, Early Career (San Mateo, CA, United States)
+- Roblox — [2027] Security Software Engineer, Early Career (San Mateo, CA, United States)
+- Roblox — [2027] Machine Learning Engineer, Early Career (San Mateo, CA, United States)
+- Lucidmotors — Intern, IT Applications Engineering, Summer 2027 (Newark, CA)
+- Instacart — Machine Learning Engineer, PhD Intern (United States - Remote)
+- Instacart — Machine Learning PhD Intern, Economics (United States - Remote)
+- Anduril — 2027 Program Manager Intern (Honolulu, Hawaii, United States)
+- EisnerAmper — 2027 Tech Assurance Summer Intern (Minneapolis, MN)
+- Lawrence Livermore National Laboratory — Business Systems Analyst Undergraduate Intern - 2027 (Livermore, CA)
+- Chiesi USA, Inc. — Intern, Business Analyst - Summer 2027 (Boston, MA)
+- Cantor Fitzgerald — 2028 Internship Program: Investment Banking (Industrials) - Chicago (Chicago, IL)
+- Northrop Grumman — 2027 Guidance Navigation Control Engineer Intern - Gilbert AZ (Gilbert, AZ)
+- Constellation — 2027 IT Development Intern - San Diego, CA (San Diego, CA)
+- Gerdau North America — 2027 Engineering Leadership Development Program (Petersburg, VA)
+- NCR Atleos — Business Analyst Intern (Frisco, TX)
+- Savannah River Nuclear Solutions — Summer Intern - Software Business Analyst (Aiken, SC)
+- CoServ — Business Systems Analyst Intern - Summer 2027 (Denton, TX)
+- Health Care Service Corporation — Early Careers - Systems Analyst Intern (Downers Grove) (Downers Grove, IL)
+- CohnReznick — Transaction Advisory Services - TAS Summer 2027 Internship – New York, NY (New York, NY)
+- CohnReznick — Valuation Advisory Services - VAS Summer 2027 Internship – Chicago, IL, New York, NY &amp; Bethesda, MD (Bethesda, MD)
+- Qualcomm — RF/Analog Design/Mixed-Signal Engineering Internship – Summer 2027 (Tempe, AZ)
+- Maven Securities — Campus Recruitment Lead, Chicago (Chicago, IL)
+- Nissan Motor Corporation — Treasury Intern - Summer 2027 - Franklin, HQ (Franklin, TN)
+- BDO USA — Summer Analyst, Investment Banking, BDO Capital Advisors - Summer 2027 (Richmond) (Richmond, VA)
+- Plante Moran — 2028 PMCF Investment Banking Summer Analyst (Grand Rapids, MI)
+- Nissan Motor Corporation — Purchasing Critical Minerals Intern - Summer 2027 - Franklin, TN (Franklin, TN)
+- Alvarez &amp; Marsal — Intern, Corporate Transaction Tax &amp; Advisory (CTTA) - Summer 2027 (New York, NY)
+- Light &amp; Wonder — Leadership Development Program (LDP) (Las Vegas, NV)
+- JM Test Systems, LLC. — Leadership Development Analyst (Baton Rouge, LA)
+- Honeywell Aerospace — Intern (Bachelor's) - Spring Co-Op (Phoenix, AZ)
+- Federal Reserve Bank of Richmond — Federal Reserve Summer Business 2027 Internship (Richmond, VA)
+- Financial Technology Partners / FT Partners — 2027 July Strategic Insights Full Time Analyst (San Francisco) (San Francisco, CA)
+- Mercury Systems — 2027 IT Business Systems Intern (Andover, MA)
+- Volvo Financial Services — Intern: Business Strategy (Spring 2027) (Greensboro, NC)
+- Ryan — Summer 2027 Severance Tax Consulting Intern - Houston, TX (Houston, TX)
+- Pacific Northwest National Laboratory — NSIP Masters Intern - Nuclear, Chemical, &amp; Biological Technology (Seattle, WA)
+- BioSpace — Manager Commercial Graduate Program Vaccines (Cambridge, MA)
+- Shell — Shell Graduate Program 2027 - United States (New Orleans, LA)
+- Lockton — Summer 2027 Transaction Liability Internship (New York, NY)
+- Piper Sandler — 2027 Campus Recruiting - Investment Banking Summer Associate - Charlotte (Charlotte, NC)
+- Martin Marietta — Intern, Corporate Tax Group (Summer 2027) (Raleigh, NC)
+- DENSO in North America — DENSO Summer 2027 Internship Opportunities (Southfield, MI)
+- Susquehanna — Quantitative Systematic Trading Intern (PhD, Summer 2027) (New York, NY)
+- Susquehanna — Quantitative Systematic Trading Intern (Master's, Summer 2027) (New York, NY)
+- Google — Software Engineering Intern, BS (Summer 2027) (Mountain View, CA (multiple US))
+- Uber — Software Engineering Intern (Summer 2027, Uber Career Prep) (San Francisco, CA / Seattle, WA / Sunnyv)
+- Western Digital — Software Engineering Intern (Summer 2027) (San Jose, CA)
+- Chicago Trading Company — Quant Trading Intern (Summer 2027) (Chicago, IL)
+- Kearney & Company — IT Audit Intern (Summer 2027) 🇺🇸 (Alexandria, VA (remote))
+- Second Order Effects — Electrical Engineering Intern (Summer 2027) (El Segundo, CA / Redmond, WA)
+- The Trade Desk — Software Engineering Intern (North America, Summer 2027) (Denver, CO (multiple US))
+- Netic — Software Engineer Intern, Agent Platform / Full Stack (2026-2027) (San Francisco, CA)
+- Neuralink — Software Engineer Intern, BCI Applications ⏳ (Fremont, CA)
+- Western Digital — Software Engineering Co-op (Winter 2027) (Milpitas, CA)
+- Point72 — Quantitative Research Intern (Summer 2027) (New York, NY)
+- Capital One — Product Development Internship Program (Summer 2027) (McLean, VA / Plano, TX)
+- Solar Turbines (Caterpillar) — IT Intern (2027) (San Diego, CA)
+- Solar Turbines (Caterpillar) — Business Analyst Intern (2027) (San Diego, CA)
+- Arrowstreet Capital — Quantitative Researcher Intern (Boston, MA)
+- Arrowstreet Capital — Quantitative Developer Intern (Boston, MA)
+- Two Sigma — AI Research Scientist Intern (MS / PhD) (New York, NY)
+- Optiver — Quantitative Research Intern (PhD, Austin) (Austin, TX)
+- Two Sigma — Quantitative Researcher Intern (New York, NY)
+- Optiver — Software Engineer Intern (Austin) (Austin, TX)
+- Optiver — Software Engineer Intern (Chicago) (Chicago, IL)
+- Optiver — Quantitative Intern (Chicago, IL)
+- Susquehanna — Operations Intern (Summer 2027, June start) (Bala Cynwyd, PA)
+
+Closed 17:
+
+- Skydio — Hardware Test and Reliability Intern - Summer 2027 20 Oct
+- Zipline — System Test Automation Intern (Spring 2027) 18 Aug
+- Rocket Lab — Mechanical Engineering Intern Summer 2027 13 Sep
+- Zipline — Firmware Engineer Intern (Spring 2027) 9 Oct
+- Coinbase — Internal Audit Analytics Intern 21 Sep
+- Samsara — Account Development Representative Intern - Atlanta 21 Aug
+- Samsara — Account Development Representative Intern - Phoenix 21 Aug
+- Coinbase — Business Controller Intern 8 Sep
+- Samsara — Account Development Representative Intern - Phoenix 23 Oct
+- Samsara — Account Development Representative Intern - Atlanta 26 Oct
+- Samsara — Account Development Representative Intern - Atlanta 26 Oct
+- Samsara — Account Development Representative Intern - Phoenix 26 Oct
+- Samsara — Account Development Representative Intern - Phoenix 26 Oct
+- GRVTY — AI Scientist Intern 7 Dec
+- IMC Trading — Software Engineer Intern (Summer 2027) via tracker: sndsh404
+- IMC Trading — Hardware Engineer Intern (Summer 2027) via tracker: sndsh404
+- IMC Trading — Quantitative Trader Intern (Summer 2027) via tracker: sndsh404
+
+Trimmed 60 stale wide-net rows.
+
 ## 2026-12-15
 
 Added 63:
