@@ -1,5 +1,95 @@
 # Changelog
 
+## 2026-12-17
+
+Added 72:
+
+- Stripe — Finance & Strategy Intern (San Francisco, New York)
+- Planet Labs — Intern, GTM Business Systems & Automation (San Francisco, CA)
+- Planet Labs — Intern, Talent Management & Career Growth (San Francisco, CA)
+- Lucidmotors — Intern, IT Strategy Analyst, Summer 2027 (Newark, CA)
+- Planet Labs — Intern, Edge AI (San Francisco, CA)
+- Planet Labs — Intern, Employee Experience (San Francisco, CA)
+- Planet Labs — Intern, Geometric Software Engineer (San Francisco, CA)
+- Planet Labs — Intern, Human Resources & Tech Enablement (San Francisco, CA)
+- Planet Labs — Intern, Radiometry Software Engineering - Calibration & Validation (San Francisco, CA)
+- Planet Labs — Intern, Total Rewards (San Francisco, CA)
+- Lucidmotors — Intern, Associate HR Systems Functional Analyst, Summer 2027 (Newark, CA)
+- Instacart — Data Science PhD Intern (United States - Remote)
+- BDO USA — Tax Intern, Business Incentives Group - Summer 2027 (Boston) (Boston, MA)
+- Regal Rexnord — Enterprise Leadership Development Program (Milwaukee, WI)
+- State Street — State Street Alpha - Summer Internship 2027 (Boston, MA)
+- Lucid Motors — Intern, IT Strategy Analyst, Summer 2027 (Newark, CA)
+- LPL Financial — New Grad January 2027 - Financial Service Professional (Fort Mill) (Fort Mill, SC)
+- Saint Alphonsus — Nurse Residency Program - 2027 Spring/Summer Graduates (Boise, ID)
+- Trinity Health — Nurse Residency Program - 2027 Spring/Summer Graduates (Boise, ID)
+- JPMorganChase — 2027 Global Finance &amp; Business Management Analyst Program - Full Time Analyst Corporate Controllers Track (DE) (Newark, DE)
+- Phillips 66 — 2027 University New Hire - Commercial (Houston, TX)
+- Pyramid Global Hospitality — Leadership Development Program - Various Locations (Boston, MA)
+- The Aerospace Corporation — 2027 Space Industry Market &amp; Business Analyst Graduate Intern (El Segundo, CA)
+- Tokio Marine HCC — Associate Business Systems Analyst Intern (Wakefield, MA)
+- State Street — Global End User Experience - Workplace Technology Analyst, Full-time Internship (Jan - June 2027) (Quincy, MA)
+- Vertiv — Human Resources Leadership Development Program (2027) (Westerville, OH)
+- Engtal — Sales Executive (2027 Graduate Program) (Chicago, IL)
+- Howden — Early Careers Program - Korean Practice (New York City Metropolitan Area)
+- Dow — 2026-2027 Campus Graduate - Commercial Development Program (Midland, MI)
+- UL Solutions — 2027 Campus Full Time: Finance Development Program Associate (Northbrook, IL)
+- Weatherford — MBA Internship- GOLD Program (Houston, TX)
+- JM Test Systems, LLC. — Leadership Development Associate (Baton Rouge, LA)
+- Kearney & Company — IT Audit Intern (Summer 2027) 🇺🇸 (Alexandria, VA (remote))
+- Arrowstreet Capital — Quantitative Researcher Intern (Boston, MA)
+- Arrowstreet Capital — Quantitative Developer Intern (Boston, MA)
+- Palantir — Software Engineer Intern (Summer 2027, grad 2028) (New York, NY (multiple US))
+- Palantir — Software Engineer Intern, Infrastructure (Summer 2027, grad 2028) (New York, NY (multiple US))
+- Palantir — Software Engineer Intern, Production Infrastructure (Summer 2027, grad 2028) (New York, NY (multiple US))
+- Palantir — Software Engineer Intern, Defense Tech (Summer 2027, grad 2028) (Washington, DC (multiple US))
+- Palantir — Year at Palantir, Forward Deployed Software Engineer Intern ⏳ (New York, NY (multiple US))
+- LA-Tech.org — Technical Intern, Software / Cyber / AI (Spring 2027, remote) (Los Angeles, CA / Remote (US))
+- JPMorganChase — Corporate Analyst Development Program Summer Analyst (2027) 🛂 (New York, NY (multiple US))
+- Two Sigma — AI Research Scientist Intern (MS / PhD) (New York, NY)
+- Optiver — Quantitative Research Intern (PhD, Austin) (Austin, TX)
+- Two Sigma — Quantitative Researcher Intern (New York, NY)
+- Optiver — Software Engineer Intern (Austin) (Austin, TX)
+- Optiver — Software Engineer Intern (Chicago) (Chicago, IL)
+- Optiver — Quantitative Intern (Chicago, IL)
+- IMC Trading — Software Engineer Intern (Summer 2027) (Chicago, IL)
+- IMC Trading — Quantitative Research Intern (Summer 2027, BS / MS) (Chicago, IL)
+- IMC Trading — Machine Learning Research Intern (Summer 2027) (Chicago, IL)
+- IMC Trading — Hardware Engineer Intern (Summer 2027) (Chicago, IL)
+- IMC Trading — Quantitative Trader Intern (Summer 2027) (Chicago, IL)
+- Susquehanna — Operations Intern (Summer 2027, June start) (Bala Cynwyd, PA)
+- GE Appliances — Software Engineering Co-op (Spring 2027) (Louisville, KY)
+- Dedalus Labs — Systems Engineer / Product Manager Intern (Summer 2027) (San Francisco, CA)
+- Rippling — Software Engineer Intern, Backend / Full Stack / ML (Winter 2027) (San Francisco, CA / New York, NY / Seatt)
+- CTGT — Software Engineering Intern / Research Intern, Interpretability (Summer 2027) (San Francisco, CA)
+- Virtu Financial — Quantitative Researcher Intern (2027, Undergrad) (New York, NY)
+- Midmark — Firmware Engineering Co-op (Spring 2027) (Versailles, OH)
+- Affinius Capital — Data Scientist Intern (San Antonio, TX)
+- Circleback — Software Engineering Intern (Summer 2027) 🛂 (San Francisco, CA)
+- StepStone Group — Private Equity Infrastructure & Real Assets Summer Analyst 🛂 (New York, NY)
+- Voloridge Investment Management — Quantitative Developer Intern (2027) (Jupiter, FL)
+- Voloridge Investment Management — Quantitative Research Intern (2027) (Jupiter, FL)
+- GE Aerospace — Engines Engineering Co-op, Computer/Software Engineering (Spring 2027, Returning Students) 🛂 🇺🇸 (Cincinnati, OH / Lynn, MA)
+- Solar Turbines (Caterpillar) — Gas Compressor Data Analyst Intern 🛂 (San Diego, CA)
+- TSMC Arizona — Engineering Intern (12 roles: process, equipment, CIM / software) (Phoenix, AZ)
+- GE Appliances — Digital Technology Intern (Spring 2027) (Louisville, KY)
+- Skydio — Software Engineer Intern (Fall 2026 / Winter 2027) (San Mateo, CA)
+- Stoke Space — Software Engineer Intern 🇺🇸 (Kent, WA)
+- D. E. Shaw — Software Developer Intern (New York, NY)
+
+Closed 8:
+
+- Applied Intuition — Software Engineer - New Grad (December 2026) 14 Aug
+- Astranis — Propulsion Manufacturing Intern (Winter 2027) 18 Sep
+- Astranis — Avionics Intern (Summer 2027) 22 Sep
+- Astranis — Thermal Intern (Summer 2027) 24 Sep
+- Astranis — Thermal Intern (Winter 2027) 24 Sep
+- Mercor — Research Intern 5 Oct
+- Zipline — Data Analytics Intern (Summer 2027) 10 Sep
+- Sierra — University Recruiter 11 Aug
+
+Trimmed 60 stale wide-net rows.
+
 ## 2026-12-16
 
 Added 68:
