@@ -1,5 +1,104 @@
 # Changelog
 
+## 2026-12-18
+
+Added 71:
+
+- Planet Labs — Intern, RF Engineer (San Francisco, CA)
+- Planet Labs — Intern, Electrical Engineer (San Francisco, CA)
+- Lucidmotors — AME Intern - Powertrain (Phoenix, AZ)
+- Lucidmotors — AME Intern - Tech Developmnent (Phoenix, AZ)
+- Lucidmotors — AME Intern - Vehicle ExT (Phoenix, AZ)
+- Braze — Application Security Intern (New York City)
+- Scoutmotors — Kettering Co-Op, Engineering (Novi, Michigan, United States)
+- Schonfeld — 2027 Equity Middle Office Operations Intern (Greenwich, Connecticut, United States)
+- Schonfeld — 2027 Quantitative Research Intern (Greenwich, Connecticut, United States)
+- Schonfeld — 2027 Software Engineering Intern (Greenwich, Connecticut, United States)
+- Roblox — [2027] Analytics Data Product Intern (San Mateo, CA, United States)
+- Alvarez &amp; Marsal — Summer Analyst, Restructuring &amp; Turnaround (NACR) (Atlanta, GA)
+- Marvell Technology — Design for Test Intern, BS - Summer 2027 (Boise, ID)
+- Frazier &amp; Deeter — Campus 2028 Summer Assurance Intern (Huntsville, AL)
+- Entegris — Entegris Leadership Development Program - Supply Chain (Billerica, MA)
+- Watts Water Technologies — Finance Leadership Development Program (North Andover, MA)
+- AT&amp;T — Finance Leadership Development Program (Dallas, TX)
+- Watts Water Technologies — Commercial Leadership Development Program - Watts Applied Solutions (Blauvelt, NY)
+- Plante Moran — 2027 Business Technology Advisory Consulting Intern (Southfield, MI)
+- Labcorp — Intern - IT Business Analyst (Durham, NC)
+- Daiichi Sankyo — Regional Applications Intern (Basking Ridge, NJ)
+- Ericsson — Strategy Analyst Intern (Plano, TX)
+- Frazier &amp; Deeter — Campus 2028 Summer Tax Intern (Huntsville, AL)
+- Plante Moran — 2027 State and Local Tax (SALT) Intern (Cleveland, OH)
+- Ryan — Summer 2027 Intern, Real Property Tax (Scottsdale, AZ)
+- Cencora — Portfolio Operations Intern (Texas, United States)
+- BNP Paribas — 2028 - Summer Analyst Internship - Global Markets, Sales (Miami, FL)
+- Central Bank — Retail Banking Intern - Summer 2027 (Lees Summit, MO)
+- JPMorganChase — 2027 Latin American Debt Capital Markets Analyst Internship - Emerging Talent Summer Experience Program (New York, NY)
+- Northwestern Mutual — College Financial Representative Internship - Summer 2027 (St Louis, MO)
+- Western Alliance Bank — Summer 2027 Internship - Phoenix, AZ - Payments &amp; Deposits (Phoenix, AZ)
+- The Aerospace Corporation — 2027 Space Industry Market &amp; Business Analyst Graduate Intern (Chantilly, VA)
+- Omterra — Business Excellence Intern - Summer 2027 (Orlando, FL)
+- Cantor Fitzgerald — 2028 Internship Program: Investment Banking (Industrials) - Chicago (Chicago, IL)
+- Northrop Grumman — 2027 Guidance Navigation Control Engineer Intern - Gilbert AZ (Gilbert, AZ)
+- World Insurance Associates LLC — 2027 Internship Program - Broking Intern (Virginia Beach, VA)
+- IMA Financial Group, Inc. — Employee Benefits Private Equity M&amp;A Intern - Summer 2027 (Denver, CO)
+- State of Indiana — Governor's Summer Intern - DOR - Tax Policy (Indianapolis, IN)
+- Ryan — Summer 2027 Intern, Employment Tax (Austin, TX)
+- Gerdau North America — 2027 Engineering Leadership Development Program (Petersburg, VA)
+- NCR Atleos — Business Analyst Intern (Frisco, TX)
+- Savannah River Nuclear Solutions — Summer Intern - Software Business Analyst (Aiken, SC)
+- CoServ — Business Systems Analyst Intern - Summer 2027 (Denton, TX)
+- CohnReznick — Transaction Advisory Services - TAS Summer 2027 Internship – New York, NY (New York, NY)
+- CohnReznick — Valuation Advisory Services - VAS Summer 2027 Internship – Chicago, IL, New York, NY &amp; Bethesda, MD (Bethesda, MD)
+- Qualcomm — RF/Analog Design/Mixed-Signal Engineering Internship – Summer 2027 (Tempe, AZ)
+- Dyno Nobel — Environmental Intern (Summer 2027) (Cheyenne, WY)
+- Idaho National Laboratory — Geo-Hydrogen Intern - Summer 2027 (Idaho Falls, ID)
+- Adobe — 2027 MBA University Graduate - Product Manager (New York, NY)
+- Ewing Marion Kauffman Foundation — Business Analyst Intern (Kansas City, MO)
+- Boardwalk Pipelines — Business Process &amp; Change Management Intern (Houston, TX)
+- SAP — SAP iXp Intern - SAP Business Network Supplier Enablement &amp; Transformation Specialist (Pittsburgh, PA)
+- Maven Securities — Campus Recruitment Lead, Chicago (Chicago, IL)
+- Nissan Motor Corporation — Treasury Intern - Summer 2027 - Franklin, HQ (Franklin, TN)
+- BDO USA — Summer Analyst, Investment Banking, BDO Capital Advisors - Summer 2027 (Richmond) (Richmond, VA)
+- Nissan Motor Corporation — SAP Platform Intern - Summer 2027 - Franklin, TN (Franklin, TN)
+- Saint Luke's — Registered Nurse Residency Program- Spring 2027 Graduates (Kansas City, MO)
+- Plante Moran — 2028 PMCF Investment Banking Summer Analyst (Grand Rapids, MI)
+- Nissan Motor Corporation — Purchasing Critical Minerals Intern - Summer 2027 - Franklin, TN (Franklin, TN)
+- Wacker Chemical Corporation USA — Regulatory Affairs Summer Intern-FDA Food (Ann Arbor, MI)
+- Light &amp; Wonder — Leadership Development Program (LDP) (Las Vegas, NV)
+- JM Test Systems, LLC. — Leadership Development Analyst (Baton Rouge, LA)
+- Honeywell Aerospace — Intern (Bachelor's) - Spring Co-Op (Phoenix, AZ)
+- Federal Reserve Bank of Richmond — Federal Reserve Summer Business 2027 Internship (Richmond, VA)
+- Enterprise Mobility — Intern - IT Business Analyst, Summer 2027 (St Louis, MO)
+- Volvo Financial Services — Intern: Business Strategy (Spring 2027) (Greensboro, NC)
+- Kearney & Company — IT Audit Intern (Summer 2027) 🇺🇸 (Alexandria, VA (remote))
+- Arrowstreet Capital — Quantitative Researcher Intern (Boston, MA)
+- Arrowstreet Capital — Quantitative Developer Intern (Boston, MA)
+- Two Sigma — AI Research Scientist Intern (MS / PhD) (New York, NY)
+- Optiver — Quantitative Research Intern (PhD, Austin) (Austin, TX)
+
+Closed 18:
+
+- Anduril — 2027 Industrial Equipment Maintenance Intern 16 Nov
+- The Nuclear Company — Summer 2027 Data Science Intern
+- Applied Intuition — Embedded Software Engineer - New Grad (2027) 14 Aug
+- SpaceX — Starlink Production Technician - Entry Level 23 Jul
+- Astranis — Supplier Quality Engineer Intern (Winter 2027) 24 Sep
+- Astranis — RF Hardware Intern (Winter 2027) 30 Sep
+- Zoox — Feature Integration Intern [Summer 2027] 14 Nov
+- Figma — PhD Intern, Software Engineer - Interaction Design (2027) 4 Nov
+- Scale AI — Software Engineering Intern (Summer 2027) 4 Sep
+- Coinbase — Software Engineer Intern 8 Sep
+- Scale AI — Software Engineer, Public Sector - New Grad 23 Sep
+- Applied Intuition — Hardware Integration Engineer, New Grad
+- Metron — Technical Summer Internship - Electrical Engineering &amp; Applied Computing 3 Dec
+- IMC Trading — Software Engineer Intern (Summer 2027) via tracker: sndsh404
+- IMC Trading — Hardware Engineer Intern (Summer 2027) via tracker: sndsh404
+- IMC Trading — Quantitative Trader Intern (Summer 2027) via tracker: sndsh404
+- Voloridge Investment Management — Quantitative Developer Intern (2027) via tracker: sndsh404
+- Skydio — Software Engineer Intern (Fall 2026 / Winter 2027) via tracker: sndsh404
+
+Trimmed 60 stale wide-net rows.
+
 ## 2026-12-17
 
 Added 72:
