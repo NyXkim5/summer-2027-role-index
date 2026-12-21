@@ -1,5 +1,82 @@
 # Changelog
 
+## 2026-12-21
+
+Added 63:
+
+- SpaceX — Starlink Production Technician   - Entry Level (Redmond, WA)
+- Nuro — 2027 Summer Intern, MS/PhD, Scenario Reconstruction (Mountain View, California (HQ))
+- Lucidmotors — AME Intern - Logistics Engineering (Phoenix, AZ)
+- CJ Schwan's — Sales Internship - Summer 2027 (Charlotte, NC)
+- Northwestern Mutual — College Financial Representative Internship (Summer 2027) (St Louis, MO)
+- The Freeman Company (TFC) Brands — 2027 TFC Summer Internship Program - Corporate Tax (Dallas, TX)
+- ION — Product Management Analyst, 2027 Leadership Development Program, Uniondale (Uniondale, NY)
+- ION — Product Management Quantitative Analyst, 2027 Leadership Development Program, Uniondale (Uniondale, NY)
+- Honeywell Aerospace — Intern (Bachelor's) - Fall Co-Op (Phoenix, AZ)
+- Trane Technologies — 2027 Information Technology Intern (Minneapolis, MN)
+- Plante Moran — 2028 National Tax Office - M&amp;A Tax Consulting Intern (Columbus, OH)
+- Marsh — Finance Leadership Development Program (FLDP) Associate, New York- 2027 (New York, NY)
+- Northrop Grumman — 2027 S/W Digital Intern – Buffalo NY (Buffalo, NY)
+- Northrop Grumman — 2027 S/W Embedded Engineering Intern – Buffalo NY (Buffalo, NY)
+- Nissan Motor Corporation — Aftersales Business Planning Intern - Summer 2027 - Franklin, TN (Franklin, TN)
+- BDO USA — Tax Intern, Business Incentives Group - Summer 2027 (Boston) (Boston, MA)
+- Alvarez &amp; Marsal — Summer Analyst, Restructuring &amp; Turnaround (NACR) (Atlanta, GA)
+- Marvell Technology — Design for Test Intern, BS - Summer 2027 (Boise, ID)
+- Frazier &amp; Deeter — Campus 2028 Summer Assurance Intern (Huntsville, AL)
+- Watts Water Technologies — Finance Leadership Development Program (North Andover, MA)
+- Entegris — Entegris Leadership Development Program - Supply Chain (Bedford, MA)
+- Prysmian — Operations - Graduate Program (Claremont, NC)
+- Daiichi Sankyo — Regional Applications Intern (Basking Ridge, NJ)
+- Ericsson — Strategy Analyst Intern (Plano, TX)
+- Engtal — Sales Executive (2027 Graduate Program) (Chicago, IL)
+- Frazier &amp; Deeter — Campus 2028 Summer Tax Intern (Huntsville, AL)
+- Ryan — Summer 2027 Intern, Real Property Tax (Scottsdale, AZ)
+- EisnerAmper — 2027 Assurance Summer Intern - Not for Profit (La Jolla, CA)
+- Cencora — Portfolio Operations Intern (Texas, United States)
+- BNP Paribas — 2028 - Summer Analyst Internship - Global Markets, Sales (Miami, FL)
+- Central Bank — Retail Banking Intern - Summer 2027 (Lees Summit, MO)
+- JPMorganChase — 2027 Latin American Debt Capital Markets Analyst Internship - Emerging Talent Summer Experience Program (New York, NY)
+- Western Alliance Bank — Summer 2027 Internship - Phoenix, AZ - Payments &amp; Deposits (Phoenix, AZ)
+- Enterprise — Summer 2027 Management Trainee Sales Internship - Anchorage (Anchorage, AK)
+- Phillips 66 — 2027 University New Hire - Commercial (Houston, TX)
+- Pyramid Global Hospitality — Leadership Development Program - Various Locations (Boston, MA)
+- Omterra — Business Excellence Intern - Summer 2027 (Orlando, FL)
+- Voya Investment Management — IM Entry Level Analyst Program - Equity Research Associate (New York, NY)
+- Cantor Fitzgerald — 2028 Internship Program: Investment Banking (Industrials) - Chicago (Chicago, IL)
+- World Insurance Associates LLC — 2027 Internship Program - Broking Intern (Virginia Beach, VA)
+- IMA Financial Group, Inc. — Employee Benefits Private Equity M&amp;A Intern - Summer 2027 (Denver, CO)
+- State of Indiana — Governor's Summer Intern - DOR - Tax Policy (Indianapolis, IN)
+- Ryan — Summer 2027 Intern, Employment Tax (Austin, TX)
+- Vertiv — Human Resources Leadership Development Program (2027) (Westerville, OH)
+- Kearney & Company — IT Audit Intern (Summer 2027) 🇺🇸 (Alexandria, VA (remote))
+- Arrowstreet Capital — Quantitative Researcher Intern (Boston, MA)
+- Arrowstreet Capital — Quantitative Developer Intern (Boston, MA)
+- Two Sigma — AI Research Scientist Intern (MS / PhD) (New York, NY)
+- Optiver — Quantitative Research Intern (PhD, Austin) (Austin, TX)
+- Two Sigma — Quantitative Researcher Intern (New York, NY)
+- Optiver — Software Engineer Intern (Austin) (Austin, TX)
+- Optiver — Software Engineer Intern (Chicago) (Chicago, IL)
+- Optiver — Quantitative Intern (Chicago, IL)
+- IMC Trading — Software Engineer Intern (Summer 2027) (Chicago, IL)
+- IMC Trading — Quantitative Research Intern (Summer 2027, BS / MS) (Chicago, IL)
+- IMC Trading — Machine Learning Research Intern (Summer 2027) (Chicago, IL)
+- IMC Trading — Hardware Engineer Intern (Summer 2027) (Chicago, IL)
+- IMC Trading — Quantitative Trader Intern (Summer 2027) (Chicago, IL)
+- Susquehanna — Operations Intern (Summer 2027, June start) (Bala Cynwyd, PA)
+- GE Appliances — Software Engineering Co-op (Spring 2027) (Louisville, KY)
+- Dedalus Labs — Systems Engineer / Product Manager Intern (Summer 2027) (San Francisco, CA)
+- Rippling — Software Engineer Intern, Backend / Full Stack / ML (Winter 2027) (San Francisco, CA / New York, NY / Seatt)
+- CTGT — Software Engineering Intern / Research Intern, Interpretability (Summer 2027) (San Francisco, CA)
+
+Closed 4:
+
+- Astranis — Software Engineer - Enterprise Systems Intern (Summer 2027) 22 Sep
+- SpaceX — Production Technician - Entry Level 30 Nov
+- Coinbase — Analytics Engineer Intern 8 Sep
+- Stripe — Data Analyst, Intern 1 Oct
+
+Trimmed 60 stale wide-net rows.
+
 ## 2026-12-20
 
 Added 60:
