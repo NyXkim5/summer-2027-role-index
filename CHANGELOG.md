@@ -1,5 +1,86 @@
 # Changelog
 
+## 2026-12-22
+
+Added 60:
+
+- Live Nation Entertainment — Strategy and Analytics Intern (Beverly Hills, CA)
+- Ascension — New Graduate Nurse Residency (Nashville, TN)
+- Citi — Banking - Investment Banking, Full Time Analyst, Houston - US 2027 (Houston, TX)
+- The Church of Jesus Christ of Latter-day Saints — Business and Data Analyst (Full time, Paid Intern) - Special Projects Department (Salt Lake City, UT)
+- CGI — Business Analyst Intern – Summer Internship Program (Henderson, NV)
+- Citi — Technology, Application Development, Full Time Analyst, Irving - USA, 2027 (Irving, TX)
+- Deutsche Bank — Deutsche Bank Graduate Program - Group Audit - Jacksonville 2027 (Jacksonville, FL)
+- Plante Moran — 2027 Business Technology Advisory Consulting Intern (Southfield, MI)
+- Labcorp — Intern - IT Business Analyst (Durham, NC)
+- State Street — State Street Alpha - Summer Internship 2027 (Boston, MA)
+- Universal Music Group — Universal Music Group 2027 Summer Internship Program: Global Technology (Graduate Student Program) (New York, United States)
+- Voya Investment Management — IM Entry Level Analyst Program - Insurance Portfolio Management Associate (Atlanta, GA)
+- Lucid Motors — Intern, IT Strategy Analyst, Summer 2027 (Newark, CA)
+- Ashurst Perkins Coie — Finance Regulatory &amp; Investment Funds Entry-Level Associate Attorney – Fall 2027 (Washington, DC)
+- Voya Investment Management — IM Entry Level Analyst Program - Product Management Analyst (New York, NY)
+- Howden — Early Careers Program - Korean Practice (New York, NY)
+- Xylem — Finance Leadership Development Program (Charlotte, NC)
+- Anduril Industries — 2027 New Grad Product Manager (Washington, DC)
+- JPMorganChase — 2027 Chase Leadership Development Program — Full-Time Analyst (Winter Cohort) Consumer &amp; Community Banking Consumer Bank Financial Product Focused - (NY Metro &amp; Columbus) (New York, NY)
+- The Aerospace Corporation — 2027 Space Industry Market &amp; Business Analyst Graduate Intern (El Segundo, CA)
+- Tokio Marine HCC — Associate Business Systems Analyst Intern (Wakefield, MA)
+- Chiesi USA, Inc. — Intern, Business Analyst - Summer 2027 (Boston, MA)
+- NCR Atleos — Business Analyst Intern (Frisco, TX)
+- Susquehanna — Quantitative Systematic Trading Intern (PhD, Summer 2027) (New York, NY)
+- Susquehanna — Quantitative Systematic Trading Intern (Master's, Summer 2027) (New York, NY)
+- Google — Software Engineering Intern, BS (Summer 2027) (Mountain View, CA (multiple US))
+- Uber — Software Engineering Intern (Summer 2027, Uber Career Prep) (San Francisco, CA / Seattle, WA / Sunnyv)
+- Western Digital — Software Engineering Intern (Summer 2027) (San Jose, CA)
+- Chicago Trading Company — Quant Trading Intern (Summer 2027) (Chicago, IL)
+- Kearney & Company — IT Audit Intern (Summer 2027) 🇺🇸 (Alexandria, VA (remote))
+- Second Order Effects — Electrical Engineering Intern (Summer 2027) (El Segundo, CA / Redmond, WA)
+- The Trade Desk — Software Engineering Intern (North America, Summer 2027) (Denver, CO (multiple US))
+- Netic — Software Engineer Intern, Agent Platform / Full Stack (2026-2027) (San Francisco, CA)
+- Neuralink — Software Engineer Intern, BCI Applications ⏳ (Fremont, CA)
+- Western Digital — Software Engineering Co-op (Winter 2027) (Milpitas, CA)
+- Point72 — Quantitative Research Intern (Summer 2027) (New York, NY)
+- Capital One — Product Development Internship Program (Summer 2027) (McLean, VA / Plano, TX)
+- Solar Turbines (Caterpillar) — IT Intern (2027) (San Diego, CA)
+- Solar Turbines (Caterpillar) — Business Analyst Intern (2027) (San Diego, CA)
+- Unison (GE Aerospace) — Engineering Intern (Summer 2027) 🛂 🇺🇸 (Jacksonville, FL)
+- Five Rings — Software Developer Intern (Summer 2027) (New York, NY)
+- Five Rings — Quantitative Trader Intern (Summer 2027) (New York, NY)
+- Arrowstreet Capital — Quantitative Researcher Intern (Boston, MA)
+- Arrowstreet Capital — Quantitative Developer Intern (Boston, MA)
+- Two Sigma — AI Research Scientist Intern (MS / PhD) (New York, NY)
+- Optiver — Quantitative Research Intern (PhD, Austin) (Austin, TX)
+- Two Sigma — Quantitative Researcher Intern (New York, NY)
+- Optiver — Software Engineer Intern (Austin) (Austin, TX)
+- Optiver — Software Engineer Intern (Chicago) (Chicago, IL)
+- Optiver — Quantitative Intern (Chicago, IL)
+- Susquehanna — Operations Intern (Summer 2027, June start) (Bala Cynwyd, PA)
+- GE Appliances — Software Engineering Co-op (Spring 2027) (Louisville, KY)
+- Virtu Financial — Quantitative Researcher Intern (2027, Undergrad) (New York, NY)
+- Midmark — Firmware Engineering Co-op (Spring 2027) (Versailles, OH)
+- Affinius Capital — Data Scientist Intern (San Antonio, TX)
+- Circleback — Software Engineering Intern (Summer 2027) 🛂 (San Francisco, CA)
+- StepStone Group — Private Equity Infrastructure & Real Assets Summer Analyst 🛂 (New York, NY)
+- Voloridge Investment Management — Quantitative Developer Intern (2027) (Jupiter, FL)
+- Voloridge Investment Management — Quantitative Research Intern (2027) (Jupiter, FL)
+- GE Aerospace — Engines Engineering Co-op, Computer/Software Engineering (Spring 2027, Returning Students) 🛂 🇺🇸 (Cincinnati, OH / Lynn, MA)
+
+Closed 11:
+
+- Anduril — 2027 Product Data Quality Co-op 17 Nov
+- Astranis — Propulsion Test Intern (Summer 2027) 22 Sep
+- Gusto — Future Opportunities: Early Career Sales Talent 11 Jun
+- DV Trading — Accounting Intern - Summer 2027 8 Dec
+- Rocket Lab — Security Analyst Intern Summer 2027 16 Sep
+- Anduril — Software Engineer, Tracking
+- DV Trading — Client Platforms Engineer Intern - Summer 2027 10 Sep
+- Scoutmotors — Kettering Co-Op, Engineering 17 Dec
+- IMC Trading — Software Engineer Intern (Summer 2027) via tracker: sndsh404
+- IMC Trading — Hardware Engineer Intern (Summer 2027) via tracker: sndsh404
+- IMC Trading — Quantitative Trader Intern (Summer 2027) via tracker: sndsh404
+
+Trimmed 60 stale wide-net rows.
+
 ## 2026-12-21
 
 Added 63:
