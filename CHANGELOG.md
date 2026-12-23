@@ -1,5 +1,86 @@
 # Changelog
 
+## 2026-12-23
+
+Added 64:
+
+- Regent — Hydrodynamics Engineering Intern (North Kingstown, Rhode Island, USA)
+- Databricks — AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027) (New York City, New York; San Francisco, )
+- MongoDB — 2027 - Sales Intern, US (Austin; New York City)
+- Astranis — Avionics Intern (Spring 2027) (San Francisco)
+- Guggenheim Securities — 2028 Guggenheim Securities Investment Banking Summer Analyst - Richmond Healthcare (Richmond, VA)
+- Ryan — Summer 2027 Intern, Real Property Tax (Sacramento, CA)
+- State of Indiana — Governor's Summer Intern - DOR - Tax Policy (Indianapolis, IN)
+- Samet Corporation — Summer 2027 Real Estate Internship Program – Greensboro, NC (Greensboro, NC)
+- Citi — Banking - Investment Banking, Summer Analyst, Chicago - US, 2028 (Chicago, IL)
+- Archer — Banking Analyst (Coverage M&amp;A) Graduate Program 2027 New York City (New York, NY)
+- Xylem — Engineering Leadership Development Program (Morrisville, NC)
+- NVIDIA — Product Manager MBA Intern, Enterprise AI - Summer 2027 (Santa Clara, CA)
+- Stripe — Product Manager: New Grad Accelerator (Seattle, WA)
+- FTI — Business Analyst Internship-Summer 2027 (Menasha, WI)
+- TikTok — Business Analyst - Intern (GBS) - 2027 Start (San Jose, CA)
+- TikTok — Seller Strategy Business Analyst Project Intern (TikTok Shop - US Operation) - 2025 Start (BS/MS) (Seattle, WA)
+- The Campbell's Company — Business Analyst (Co-op), DA&amp;AI (United States)
+- WSP in the U.S. — Early Career Geologist (Savannah, GA)
+- Piper Sandler — Campus Recruiting – 2028 Investment Banking Summer Analyst – Charlotte, NC (Charlotte, NC)
+- Plante Moran — 2028 National Tax Office - M&amp;A Tax Consulting Intern (Cincinnati, OH)
+- Denali Therapeutics — Intern, Late Phase Analytical Development (South San Francisco, CA)
+- Wells Fargo — 2028 Investment Banking Summer Internship – Early Careers (Chicago/DC) (Chicago, IL)
+- Dyno Nobel — Environmental Intern (Summer 2027) (Cheyenne, WY)
+- AdventHealth — Nurse Residency Program Spring Cohort (Ocala, FL)
+- Merck KGaA, Darmstadt, Germany — Associate, GOglobal Graduate Program (Burlington, MA)
+- Crowe — MSFT AI Business Solutions Implementation Intern (Atlanta, GA)
+- Univera Healthcare — College Intern - Summer 2027 - Business Capability Transformation (Buffalo, NY)
+- Archer — Banking Associate Graduate Program 2027 New York City – Real Estate, Gaming and Lodging (New York, NY)
+- Wolverine Trading — Entry Level C++ Software Engineer (Spring 2027 Graduates) (Chicago, IL)
+- Roche — 2027 Summer Intern - Reagent Technologies Chemistry (Santa Clara, CA)
+- Purvis, Gray &amp; Company, LLP ~ Certified Public Accountants — Summer 2027 Audit Internship (May - August 2027) - Gainesville (Gainesville, FL)
+- Morgan, Lewis &amp; Bockius LLP — Boston - Investment Management - 2027 Entry-Level Associate (Boston, MA)
+- Martin Marietta — Intern, Geology (Summer 2027) (Raleigh, NC)
+- BRG — 2027 Summer Associate (Intern) - Corporate Finance - Healthcare Transaction Advisory - Nashville, TN (Nashville, TN)
+- Momentum — 2027 Launch Graduate Program: Procurement Analyst (Dallas, TX)
+- Gerdau North America — 2027 Engineering Leadership Development Program (Midlothian, TX)
+- Alvarez &amp; Marsal — Summer Analyst, Restructuring &amp; Turnaround (Houston, TX)
+- AT&amp;T — Finance Leadership Development Program (Dallas, TX)
+- Watts Water Technologies — Commercial Leadership Development Program - Watts Applied Solutions (Blauvelt, NY)
+- Labcorp — Intern - IT Business Analyst (Burlington, NC)
+- Plante Moran — 2027 Family Office - Estate Planning Advisor Entry Level (East Lansing, MI)
+- LPL Financial — New Grad Summer 2027 - Financial Service Professional (Tempe) (Tempe, AZ)
+- Howden — Early Careers Program - Private Equity/Marine (St Louis, MO)
+- Regal Rexnord — Enterprise Leadership Development Program (Milwaukee, WI)
+- LPL Financial — New Grad January 2027 - Financial Service Professional (Fort Mill) (Fort Mill, SC)
+- Nominal — Mission Dev Engineer, U.S. Government - New Grad (Summer 2027) (New York, NY)
+- Ryan — Summer 2027 Intern, Credits and Incentives (The Woodlands, TX)
+- Kearney & Company — IT Audit Intern (Summer 2027) 🇺🇸 (Alexandria, VA (remote))
+- Old Mission — Software Engineer Intern (Summer 2027, June Start) (Chicago, IL)
+- Akuna Capital — Software Engineer Intern (Summer 2027, Python / C++ / Full Stack / C# .NET) (Chicago, IL)
+- Hudson River Trading — Software Engineering Intern (Summer 2027, C++ / Python) (New York, NY (multiple))
+- BAE Systems — Software Engineering Intern I (Summer 2027) 🇺🇸 (Nashua, NH)
+- Arrowstreet Capital — Quantitative Researcher Intern (Boston, MA)
+- Arrowstreet Capital — Quantitative Developer Intern (Boston, MA)
+- Flow Traders — Quantitative Trading Intern (Summer 2027) (New York, NY)
+- Palantir — Software Engineer Intern (Summer 2027, grad 2028) (New York, NY (multiple US))
+- Palantir — Software Engineer Intern, Infrastructure (Summer 2027, grad 2028) (New York, NY (multiple US))
+- Palantir — Software Engineer Intern, Production Infrastructure (Summer 2027, grad 2028) (New York, NY (multiple US))
+- Palantir — Software Engineer Intern, Defense Tech (Summer 2027, grad 2028) (Washington, DC (multiple US))
+- Palantir — Year at Palantir, Forward Deployed Software Engineer Intern ⏳ (New York, NY (multiple US))
+- LA-Tech.org — Technical Intern, Software / Cyber / AI (Spring 2027, remote) (Los Angeles, CA / Remote (US))
+- JPMorganChase — Corporate Analyst Development Program Summer Analyst (2027) 🛂 (New York, NY (multiple US))
+- DTCC — Information Technology Intern (2027 Summer) 🛂 (Jersey City, NJ (multiple US))
+- Two Sigma — AI Research Scientist Intern (MS / PhD) (New York, NY)
+
+Closed 7:
+
+- Skydio — Flight Test Intern - Summer 2027 4 Sep
+- Saronic — Salesforce Business Systems Analyst
+- Coinbase — People Analytics Intern 8 Sep
+- Coinbase — Tax Operations Intern 8 Sep
+- Cloudflare — People Team Intern, EMEA Employment Compliance &amp; Manager Enablement (Spring 2027) 17 Nov
+- Rocket Lab — Security Analyst Intern Spring 2027 16 Sep
+- Voloridge Investment Management — Quantitative Developer Intern (2027) via tracker: sndsh404
+
+Trimmed 60 stale wide-net rows.
+
 ## 2026-12-22
 
 Added 60:
