@@ -1,5 +1,77 @@
 # Changelog
 
+## 2026-12-24
+
+Added 60:
+
+- Ericsson — Technology and AI Intern (Plano, TX)
+- MassMutual — Actuarial Analyst - Actuarial Leadership Development Program (Boston, MA)
+- Voya Investment Management — IM Entry Level Analyst Program: Jr. Business Implementation Analyst (Scottsdale, AZ)
+- Pentair — 2027 Engineering Leadership Development Program - Computer Engineering (Golden Valley, MN)
+- Sandisk — Bachelors - Finance &amp; Accounting Rotation Program (2027 New College Graduates) (Milpitas, CA)
+- Regal Rexnord — Operations Management Early Career Rotational Program Associate (Downers Grove, IL)
+- Avient Corporation — Marketing Associate - 2027 Leadership Development Program (Avon Lake, OH)
+- Guardant Health — Business Systems Analyst Intern (Palo Alto, CA)
+- Nissan Motor Corporation — Applied AI &amp; Business Innovation Intern - Summer 2027 - Franklin, TN (Franklin, TN)
+- Ryan — Summer 2027 Intern, Business Solutions (Plano, TX)
+- Metro Vein Centers — Early-Career Physician Apprentice Program — Outpatient Vein Care (Full Paid Training Provided) (Detroit, MI)
+- Engtal — Sales Executive (2027 Graduate Program) (Chicago, IL)
+- Northwestern Mutual — College Financial Representative Internship [Summer 2027] (St Louis, MO)
+- Restaurant Brands International — Operations Leadership Development Program – Miami, FL (Miami, FL)
+- Stripe — Product Manager: New Grad Accelerator (San Francisco, CA)
+- TikTok — Business Analyst - Intern (GBS) - 2027 Start (San Jose, CA)
+- Adobe — 2027 Intern - Digital Strategy Analyst, Strategic Advisory (New York, NY)
+- State of Indiana — Governor's Summer Intern - DOR - Business Systems Support (Indianapolis, IN)
+- Marmon Holdings, Inc. — Operations Leadership Development Program – Class of 2027 (Milford, NH)
+- Louis Vuitton — Business Performance Intern – Full Time 2027 (New York, NY)
+- CJ Schwan's — Sales Internship - Summer 2027 (Charlotte, NC)
+- The Freeman Company (TFC) Brands — 2027 TFC Summer Internship Program - Corporate Tax (Dallas, TX)
+- Vertex Pharmaceuticals — Summer Intern 2027, Drug Metabolism &amp; Pharmacokinetics (San Diego, CA)
+- ION — Product Management Analyst, 2027 Leadership Development Program, Uniondale (Uniondale, NY)
+- Saint Alphonsus — Nurse Residency Program - 2027 Spring/Summer Graduates (Boise, ID)
+- ION — Product Management Quantitative Analyst, 2027 Leadership Development Program, Uniondale (Uniondale, NY)
+- Honeywell Aerospace — Intern (Bachelor's) - Fall Co-Op (Phoenix, AZ)
+- Trane Technologies — 2027 Information Technology Intern (Minneapolis, MN)
+- Plante Moran — 2028 National Tax Office - M&amp;A Tax Consulting Intern (Columbus, OH)
+- Sensata Technologies — Electrical Engineer Intern (Dynapower) - Summer 2027 (South Burlington, VT)
+- Guardian Industries — Manufacturing Leadership Development Program (Richburg, SC)
+- STERIS — Intern, Mobile Solutions (Birmingham, AL)
+- S&amp;P Global — Summer intern, iLevel – GP MDS (Dallas, TX)
+- Marsh — Finance Leadership Development Program (FLDP) Associate, New York- 2027 (New York, NY)
+- Nissan Motor Corporation — Aftersales Business Planning Intern - Summer 2027 - Franklin, TN (Franklin, TN)
+- BDO USA — Tax Intern, Business Incentives Group - Summer 2027 (Boston) (Boston, MA)
+- Alvarez &amp; Marsal — Summer Analyst, Restructuring &amp; Turnaround (NACR) (Atlanta, GA)
+- Watts Water Technologies — Finance Leadership Development Program (North Andover, MA)
+- Entegris — Entegris Leadership Development Program - Supply Chain (Billerica, MA)
+- Prysmian — Operations - Graduate Program (Claremont, NC)
+- Daiichi Sankyo — Regional Applications Intern (Basking Ridge, NJ)
+- Ericsson — Strategy Analyst Intern (Plano, TX)
+- Kearney & Company — IT Audit Intern (Summer 2027) 🇺🇸 (Alexandria, VA (remote))
+- Arrowstreet Capital — Quantitative Researcher Intern (Boston, MA)
+- Arrowstreet Capital — Quantitative Developer Intern (Boston, MA)
+- Two Sigma — AI Research Scientist Intern (MS / PhD) (New York, NY)
+- Tower Research Capital — Quantitative Trader Intern (Summer 2027) (New York, NY / Chicago, IL)
+- Tower Research Capital — Quantitative Developer Intern (Summer 2027) (New York, NY / Chicago, IL)
+- Optiver — Quantitative Research Intern (PhD, Austin) (Austin, TX)
+- Optiver — Quantitative Research Intern (PhD, Chicago) (Chicago, IL)
+- Two Sigma — Quantitative Researcher Intern (New York, NY)
+- Optiver — Software Engineer Intern (Austin) (Austin, TX)
+- Optiver — Software Engineer Intern (Chicago) (Chicago, IL)
+- Optiver — Quantitative Intern (Chicago, IL)
+- Susquehanna — Operations Intern (Summer 2027, June start) (Bala Cynwyd, PA)
+- GE Appliances — Software Engineering Co-op (Spring 2027) (Louisville, KY)
+- Medpace — Feasibility Informatics Intern / Co-op (Spring 2027) (Cincinnati, OH)
+- Amazon — Operations Finance Rotational Program Intern 🛂 (Seattle, WA / Arlington, VA)
+- Delta Air Lines — Reservations Co-op (Spring 2027, data analytics / process improvement) (Atlanta, GA)
+- Midmark — Firmware Engineering Co-op (Spring 2027) (Versailles, OH)
+
+Closed 2:
+
+- Coinbase — Associate Product Manager Intern 8 Sep
+- Samsara — Electrical Engineering Co-Op 10 Nov
+
+Trimmed 60 stale wide-net rows.
+
 ## 2026-12-23
 
 Added 64:
