@@ -1,5 +1,78 @@
 # Changelog
 
+## 2026-12-26
+
+Added 60:
+
+- Alvarez &amp; Marsal — Intern, Global Transaction Tax - Summer 2027 (Miami, FL)
+- BNP Paribas — 2027 - Summer Associate Internship – Global Banking, Corporate Finance (New York, NY)
+- Enterprise — Sales Management Trainee Intern (Lynchburg, VA)
+- Shell — Shell Graduate Program 2027 - United States (Houston, TX)
+- Dow — 2026-2027 Campus Graduate - Commercial Development Program (Midland, MI)
+- Axon — Leadership Development Program 2027 (Scottsdale, AZ)
+- Evonik — Evonik Rotation Program - Early Career Engineers (Lafayette, IN)
+- BAE Systems, Inc. — Engineering Leadership Development (ELDP), AMS Defense (Manchester, NH)
+- Veradigm® — Business Analyst Intern (Raleigh, NC)
+- Tactile Medical — Business Process Analyst Intern (Minneapolis, MN)
+- Deutsche Bank — Deutsche Bank Graduate Programme - Technology, Data and Innovation (TDI) – Cary 2027 (Cary, NC)
+- LewisGale Regional Health System — New Grad RN Residency (Pulaski, VA)
+- Nominal — Mission Dev Engineer - New Grad (Summer 2027) (New York, NY)
+- Saint Luke's — RN Residency - Saint Luke's Plaza - Spring 2027 Graduates (Kansas City, MO)
+- GSI Environmental Inc. — Summer 2027 Internship (Missoula, MT)
+- Voya Investment Management — IM Entry Level Analyst Program: Jr. Middle Office Analyst (Atlanta, GA)
+- Safelite — Finance Global Early Career Professional (Columbus, OH)
+- Guggenheim Securities — 2028 Guggenheim Securities Investment Banking Summer Analyst - Richmond Healthcare (Richmond, VA)
+- Ryan — Summer 2027 Intern, Real Property Tax (Sacramento, CA)
+- State of Indiana — Governor's Summer Intern - DOR - Tax Policy (Indianapolis, IN)
+- Samet Corporation — Summer 2027 Real Estate Internship Program – Greensboro, NC (Greensboro, NC)
+- Citi — Banking - Investment Banking, Summer Analyst, Chicago - US, 2028 (Chicago, IL)
+- Xylem — Engineering Leadership Development Program (Morrisville, NC)
+- NVIDIA — Product Manager MBA Intern, Enterprise AI - Summer 2027 (Santa Clara, CA)
+- Stripe — Product Manager: New Grad Accelerator (Seattle, WA)
+- FTI — Business Analyst Internship-Summer 2027 (Menasha, WI)
+- TikTok — Business Analyst - Intern (GBS) - 2027 Start (San Jose, CA)
+- TikTok — Seller Strategy Business Analyst Project Intern (TikTok Shop - US Operation) - 2025 Start (BS/MS) (Seattle, WA)
+- The Campbell's Company — Business Analyst (Co-op), DA&amp;AI (United States)
+- WSP in the U.S. — Early Career Geologist (Savannah, GA)
+- Piper Sandler — Campus Recruiting – 2028 Investment Banking Summer Analyst – Charlotte, NC (Charlotte, NC)
+- Plante Moran — 2028 National Tax Office - M&amp;A Tax Consulting Intern (Cincinnati, OH)
+- Denali Therapeutics — Intern, Late Phase Analytical Development (South San Francisco, CA)
+- Wells Fargo — 2028 Investment Banking Summer Internship – Early Careers (Chicago/DC) (Chicago, IL)
+- Dyno Nobel — Environmental Intern (Summer 2027) (Cheyenne, WY)
+- AdventHealth — Nurse Residency Program Spring Cohort (Ocala, FL)
+- Merck KGaA, Darmstadt, Germany — Associate, GOglobal Graduate Program (Burlington, MA)
+- Crowe — MSFT AI Business Solutions Implementation Intern (Atlanta, GA)
+- Univera Healthcare — College Intern - Summer 2027 - Business Capability Transformation (Buffalo, NY)
+- Archer — Banking Associate Graduate Program 2027 New York City – Real Estate, Gaming and Lodging (New York, NY)
+- Wolverine Trading — Entry Level C++ Software Engineer (Spring 2027 Graduates) (Chicago, IL)
+- Ascension — New Grad Registered Nurse Residency Orthopedics (Austin, TX)
+- Roche — 2027 Summer Intern - Reagent Technologies Chemistry (Santa Clara, CA)
+- Purvis, Gray &amp; Company, LLP ~ Certified Public Accountants — Summer 2027 Audit Internship (May - August 2027) - Gainesville (Gainesville, FL)
+- Martin Marietta — Intern, Geology (Summer 2027) (Raleigh, NC)
+- BRG — 2027 Summer Associate (Intern) - Corporate Finance - Healthcare Transaction Advisory - Nashville, TN (Nashville, TN)
+- Kearney & Company — IT Audit Intern (Summer 2027) 🇺🇸 (Alexandria, VA (remote))
+- Second Order Effects — Electrical Engineering Intern (Summer 2027) (El Segundo, CA / Redmond, WA)
+- The Trade Desk — Software Engineering Intern (North America, Summer 2027) (Denver, CO (multiple US))
+- Netic — Software Engineer Intern, Agent Platform / Full Stack (2026-2027) (San Francisco, CA)
+- Neuralink — Software Engineer Intern, BCI Applications ⏳ (Fremont, CA)
+- Western Digital — Software Engineering Co-op (Winter 2027) (Milpitas, CA)
+- Point72 — Quantitative Research Intern (Summer 2027) (New York, NY)
+- Capital One — Product Development Internship Program (Summer 2027) (McLean, VA / Plano, TX)
+- Solar Turbines (Caterpillar) — IT Intern (2027) (San Diego, CA)
+- Solar Turbines (Caterpillar) — Business Analyst Intern (2027) (San Diego, CA)
+- Unison (GE Aerospace) — Engineering Intern (Summer 2027) 🛂 🇺🇸 (Jacksonville, FL)
+- Five Rings — Software Developer Intern (Summer 2027) (New York, NY)
+- Five Rings — Quantitative Trader Intern (Summer 2027) (New York, NY)
+- Arrowstreet Capital — Quantitative Researcher Intern (Boston, MA)
+
+Closed 3:
+
+- IMC Trading — Software Engineer Intern (Summer 2027) via tracker: sndsh404
+- IMC Trading — Hardware Engineer Intern (Summer 2027) via tracker: sndsh404
+- IMC Trading — Quantitative Trader Intern (Summer 2027) via tracker: sndsh404
+
+Trimmed 60 stale wide-net rows.
+
 ## 2026-12-25
 
 Added 60:
