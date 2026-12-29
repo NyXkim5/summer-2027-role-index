@@ -2,6 +2,78 @@
 
 ## 2026-12-29
 
+Added 60:
+
+- BDO USA — Tax Intern, Transfer Pricing - Summer 2027 (Dallas) (Dallas, TX)
+- ION — Software Developer, 2027 Leadership Development Program, Houston (Houston, TX)
+- LivaNova — Strategy and Corporate Development Summer Intern (Texas, United States)
+- Copart — Technology Product Analyst Intern (Dallas, TX)
+- Shell — Shell Graduate Program 2027 - United States (Norco, LA)
+- Momentum — 2027 Launch Graduate Program: Associate Strategy &amp; Operations Analyst (Dallas, TX)
+- Engtal — Sales Executive (2027 Graduate Program) (Chicago, IL)
+- Alvarez &amp; Marsal — Intern, Global Transaction Tax - Summer 2027 (New York, NY)
+- BNP Paribas — 2027 - Summer Associate Internship – Global Banking, Corporate Finance (New York, NY)
+- Axon — Leadership Development Program 2027 (Scottsdale, AZ)
+- Evonik — Evonik Rotation Program - Early Career Engineers (Lafayette, IN)
+- ION — Rotational Analyst, 2027 Leadership Development Program, Chicago (Chicago, IL)
+- Tactile Medical — Business Process Analyst Intern (Minneapolis, MN)
+- Wipfli — Audit Internship- Summer 2028 (Eau Claire, WI)
+- Boston Consulting Group (BCG) — Associate, Short Lead Time Campus, Great Lakes (Chicago, IL)
+- GSI Environmental Inc. — Summer 2027 Internship (Missoula, MT)
+- Voya Investment Management — IM Entry Level Analyst Program: Jr. Middle Office Analyst (Atlanta, GA)
+- Safelite — Finance Global Early Career Professional (Columbus, OH)
+- WTW — Early Careers: Corporate Risk and Broking (CRB) Graduate Development Program Analyst – Client Advocacy, Commercial Lines – Atlanta, Chicago, New York - 2027 (Atlanta, GA)
+- State of Indiana — Governor's Summer Intern - DOR - Tax Policy (Indianapolis, IN)
+- Samet Corporation — Summer 2027 Real Estate Internship Program – Greensboro, NC (Greensboro, NC)
+- Plante Moran — 2028 National Tax Office - M&amp;A Tax Consulting Intern (Chicago, IL)
+- Citi — Banking - Investment Banking, Summer Analyst, Chicago - US, 2028 (Chicago, IL)
+- Xylem — Engineering Leadership Development Program (Morrisville, NC)
+- NVIDIA — Product Manager MBA Intern, Enterprise AI - Summer 2027 (Santa Clara, CA)
+- Stripe — Product Manager: New Grad Accelerator (Seattle, WA)
+- TikTok — Business Analyst - Intern (GBS) - 2027 Start (San Jose, CA)
+- TikTok — Seller Strategy Business Analyst Project Intern (TikTok Shop - US Operation) - 2025 Start (BS/MS) (Seattle, WA)
+- The Campbell's Company — Business Analyst (Co-op), DA&amp;AI (United States)
+- Google — Software Engineering Intern, BS (Summer 2027) (Mountain View, CA (multiple US))
+- Uber — Software Engineering Intern (Summer 2027, Uber Career Prep) (San Francisco, CA / Seattle, WA / Sunnyv)
+- Western Digital — Software Engineering Intern (Summer 2027) (San Jose, CA)
+- Chicago Trading Company — Quant Trading Intern (Summer 2027) (Chicago, IL)
+- Kearney & Company — IT Audit Intern (Summer 2027) 🇺🇸 (Alexandria, VA (remote))
+- Arrowstreet Capital — Quantitative Researcher Intern (Boston, MA)
+- Arrowstreet Capital — Quantitative Developer Intern (Boston, MA)
+- Two Sigma — AI Research Scientist Intern (MS / PhD) (New York, NY)
+- Optiver — Quantitative Research Intern (PhD, Austin) (Austin, TX)
+- Two Sigma — Quantitative Researcher Intern (New York, NY)
+- Optiver — Software Engineer Intern (Austin) (Austin, TX)
+- Optiver — Software Engineer Intern (Chicago) (Chicago, IL)
+- Optiver — Quantitative Intern (Chicago, IL)
+- IMC Trading — Software Engineer Intern (Summer 2027) (Chicago, IL)
+- IMC Trading — Quantitative Research Intern (Summer 2027, BS / MS) (Chicago, IL)
+- IMC Trading — Machine Learning Research Intern (Summer 2027) (Chicago, IL)
+- IMC Trading — Hardware Engineer Intern (Summer 2027) (Chicago, IL)
+- IMC Trading — Quantitative Trader Intern (Summer 2027) (Chicago, IL)
+- Susquehanna — Operations Intern (Summer 2027, June start) (Bala Cynwyd, PA)
+- GE Appliances — Software Engineering Co-op (Spring 2027) (Louisville, KY)
+- Dedalus Labs — Systems Engineer / Product Manager Intern (Summer 2027) (San Francisco, CA)
+- Rippling — Software Engineer Intern, Backend / Full Stack / ML (Winter 2027) (San Francisco, CA / New York, NY / Seatt)
+- CTGT — Software Engineering Intern / Research Intern, Interpretability (Summer 2027) (San Francisco, CA)
+- Midmark — Firmware Engineering Co-op (Spring 2027) (Versailles, OH)
+- JPMorganChase — Markets Summer Analyst (2027, Sales / Trading / Structuring / Digital Markets) 🛂 (New York, NY (multiple US))
+- JPMorganChase — Commercial & Investment Bank Innovation Development Summer Analyst, Product Track (2027) 🛂 (Chicago, IL (multiple US))
+- Affinius Capital — Data Scientist Intern (San Antonio, TX)
+- Circleback — Software Engineering Intern (Summer 2027) 🛂 (San Francisco, CA)
+- Solar Turbines (Caterpillar) — Gas Compressor Data Analyst Intern 🛂 (San Diego, CA)
+- TSMC Arizona — Engineering Intern (12 roles: process, equipment, CIM / software) (Phoenix, AZ)
+- GE Appliances — Digital Technology Intern (Spring 2027) (Louisville, KY)
+
+Closed 2:
+
+- Base Power — Business Operations, MBA Intern 15 Sep
+- Coinbase — Sales Intern 8 Sep
+
+Trimmed 60 stale wide-net rows.
+
+## 2026-12-29
+
 Added 63:
 
 - Vast — Space Food Systems Intern (Long Beach, California, United States)
