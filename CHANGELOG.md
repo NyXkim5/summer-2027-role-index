@@ -1,5 +1,86 @@
 # Changelog
 
+## 2026-12-29
+
+Added 63:
+
+- Vast — Space Food Systems Intern (Long Beach, California, United States)
+- SpaceX — Entry Level Laser Production Technician (Redmond, WA)
+- Dropbox — Global Marketing Campaigns Intern (Summer 2027) (Remote - US: All locations)
+- Parsons Corporation — Process Improvement Intern - Summer 2027 (Huntsville, AL)
+- Nevada Gold Mines — Nevada Gold Mines - 2027 Summer Intern Program (Elko, NV)
+- Enterprise — Sales Management Trainee Intern (Norfolk, VA)
+- Northwestern Mutual — College Financial Representative Internship Summer 2027 (St Louis, MO)
+- Roche — 2027 Summer Intern - PHCS Assay Development (Tucson, AZ)
+- Sherwin-Williams — June 2027 Leadership Development Program R&amp;D- Minneapolis (Minneapolis, MN)
+- State Street — State Street Alpha - Summer Internship 2027 (Boston, MA)
+- Maximus — 2027 Summer Internship-Business Analyst Intern (United States)
+- Ascension — New Grad Registered Nurse Residency Pulmonary (Austin, TX)
+- LewisGale Regional Health System — New Grad RN Residency (Blacksburg, VA)
+- Saint Luke's — RN Residency - Saint Luke's South - Spring 2027 Graduates (Overland Park, KS)
+- Lazard — 2028 Summer Analyst - Minneapolis Industrials &amp; Technology (Minneapolis, MN)
+- Wipfli — Audit Internship, Summer 2028 (Bozeman, MT)
+- Bennett Thrasher — Tax Intern - Summer 2028 (Atlanta, GA)
+- Vertiv — Design Engineering Internship (Summer 2027) (Fort Lauderdale, FL)
+- Whirlpool Corporation — Global Supply Chain Leadership Development Program (GSCLDP) - Full Time (Benton Harbor, MI)
+- JPMorganChase — 2027 Business Transformation Internship - Emerging Talent Summer Experience Program (Columbus, OH)
+- Illinois Housing Development Authority — Business System Analyst Intern (Chicago, IL)
+- Navy Federal Credit Union — Summer Associate Internship (Product Strategist/Business Analyst) (Pensacola, FL)
+- Ryan — Summer 2027 Intern, Business Solutions (Plano, TX)
+- Chatham Financial — 2027 Business Intern- Kennett Square, PA (Kennett Square, PA)
+- GSI Environmental Inc. — Summer 2027 Internship (Helena, MT)
+- Stripe — Product Manager: New Grad Accelerator (San Francisco, CA)
+- New York Power Authority — Digital Transformation Office Intern (White Plains, NY)
+- Arcus Biosciences — Supply Chain ERP Readiness Intern (Hayward, CA)
+- Susquehanna — Quantitative Systematic Trading Intern (PhD, Summer 2027) (New York, NY)
+- Susquehanna — Quantitative Systematic Trading Intern (Master's, Summer 2027) (New York, NY)
+- Kearney & Company — IT Audit Intern (Summer 2027) 🇺🇸 (Alexandria, VA (remote))
+- Arrowstreet Capital — Quantitative Researcher Intern (Boston, MA)
+- Arrowstreet Capital — Quantitative Developer Intern (Boston, MA)
+- Two Sigma — AI Research Scientist Intern (MS / PhD) (New York, NY)
+- Tower Research Capital — Quantitative Trader Intern (Summer 2027) (New York, NY / Chicago, IL)
+- Tower Research Capital — Quantitative Developer Intern (Summer 2027) (New York, NY / Chicago, IL)
+- Optiver — Quantitative Research Intern (PhD, Austin) (Austin, TX)
+- Optiver — Quantitative Research Intern (PhD, Chicago) (Chicago, IL)
+- Two Sigma — Quantitative Researcher Intern (New York, NY)
+- Optiver — Software Engineer Intern (Austin) (Austin, TX)
+- Optiver — Software Engineer Intern (Chicago) (Chicago, IL)
+- Optiver — Quantitative Intern (Chicago, IL)
+- Susquehanna — Operations Intern (Summer 2027, June start) (Bala Cynwyd, PA)
+- GE Appliances — Software Engineering Co-op (Spring 2027) (Louisville, KY)
+- Medpace — Feasibility Informatics Intern / Co-op (Spring 2027) (Cincinnati, OH)
+- Amazon — Operations Finance Rotational Program Intern 🛂 (Seattle, WA / Arlington, VA)
+- Delta Air Lines — Reservations Co-op (Spring 2027, data analytics / process improvement) (Atlanta, GA)
+- Midmark — Firmware Engineering Co-op (Spring 2027) (Versailles, OH)
+- Affinius Capital — Data Scientist Intern (San Antonio, TX)
+- Circleback — Software Engineering Intern (Summer 2027) 🛂 (San Francisco, CA)
+- GE Appliances — Digital Technology Intern (Spring 2027) (Louisville, KY)
+- D. E. Shaw — Software Developer Intern (New York, NY)
+- D. E. Shaw — Quantitative Analyst Intern (New York, NY)
+- D. E. Shaw — Quantitative Analyst Intern (PhD) (New York, NY)
+- TikTok — Research Scientist Intern, TikTok Recommendation NextGen LLM (PhD, 2027 Start) (San Jose, CA)
+- TikTok — Applied Scientist Intern, Trust & Safety Multimodal Foundation Model (PhD, 2027 Start) (San Jose, CA / Seattle, WA)
+- ASM — Software Engineering Intern (Spring 2027) ()
+- TikTok — Applied Scientist Intern, Business Integrity (PhD, 2027 Start) (San Jose, CA)
+- TikTok — Applied Scientist Intern, Monetization GenAI (PhD, 2027 Start) (San Jose, CA)
+- TikTok — Applied Scientist Intern, Monetization Technology (PhD, 2027 Start) (San Jose, CA)
+- TikTok — Research Scientist Intern, E-commerce Recommendation LLM (PhD, 2027 Start) (San Jose, CA / Seattle, WA)
+- Citi — Services Summer Analyst (2027, grad Dec 2027 – May 2028) 🛂 (New York, NY)
+- Aquatic Capital — Software Engineer Intern (Summer 2027) (Chicago, IL)
+
+Closed 8:
+
+- Muonspace — Harness Design Co-Op 20 Nov
+- Zipline — Global Supply Management Intern, Summer 2027
+- Vast — Emerging Talent - Manufacturing Engineering Internship 10 Sep
+- Vast — Emerging Talent - Mechanical/Aerospace Engineering Internship 10 Sep
+- Muonspace — People Operations Intern (Summer 2027) 2 Oct
+- MongoDB — 2027 - AI and People Transformation Intern, NYC 8 Dec
+- Voloridge Investment Management — Quantitative Developer Intern (2027) via tracker: sndsh404
+- Skydio — Software Engineer Intern (Fall 2026 / Winter 2027) via tracker: sndsh404
+
+Trimmed 60 stale wide-net rows.
+
 ## 2026-12-27
 
 Added 60:
