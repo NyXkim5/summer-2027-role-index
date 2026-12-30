@@ -1,5 +1,91 @@
 # Changelog
 
+## 2026-12-30
+
+Added 64:
+
+- Rocket Lab — Information Systems Intern Summer 2027 (Albuquerque, NM)
+- Rocket Lab — Spacecraft Operations Intern Summer 2027 (Littleton, CO)
+- Muonspace — Product Management Intern-Information Systems (Summer 2027) (San Jose, CA)
+- Vast — Construction and Facilities Intern (Long Beach, California, United States)
+- The Voleon Group — Operations Associate (University Hire) (New York, NY)
+- Diageo — Supply Leadership Development Program (Plainfield, IL)
+- DLA Piper — Private Equity Entry Level Attorney (Professional Track) (Greater Chicago Area)
+- Pentair — 2027 Engineering Leadership Development Program - Computer Engineering (Delavan, WI)
+- LewisGale Regional Health System — New Grad RN Residency (Pulaski, VA)
+- Kearney & Company — IT Audit Intern (Summer 2027) 🇺🇸 (Alexandria, VA (remote))
+- Second Order Effects — Electrical Engineering Intern (Summer 2027) (El Segundo, CA / Redmond, WA)
+- The Trade Desk — Software Engineering Intern (North America, Summer 2027) (Denver, CO (multiple US))
+- Netic — Software Engineer Intern, Agent Platform / Full Stack (2026-2027) (San Francisco, CA)
+- Neuralink — Software Engineer Intern, BCI Applications ⏳ (Fremont, CA)
+- Western Digital — Software Engineering Co-op (Winter 2027) (Milpitas, CA)
+- Point72 — Quantitative Research Intern (Summer 2027) (New York, NY)
+- Capital One — Product Development Internship Program (Summer 2027) (McLean, VA / Plano, TX)
+- Solar Turbines (Caterpillar) — IT Intern (2027) (San Diego, CA)
+- Solar Turbines (Caterpillar) — Business Analyst Intern (2027) (San Diego, CA)
+- Unison (GE Aerospace) — Engineering Intern (Summer 2027) 🛂 🇺🇸 (Jacksonville, FL)
+- Five Rings — Software Developer Intern (Summer 2027) (New York, NY)
+- Five Rings — Quantitative Trader Intern (Summer 2027) (New York, NY)
+- Old Mission — Software Engineer Intern (Summer 2027, June Start) (Chicago, IL)
+- Akuna Capital — Software Engineer Intern (Summer 2027, Python / C++ / Full Stack / C# .NET) (Chicago, IL)
+- Hudson River Trading — Software Engineering Intern (Summer 2027, C++ / Python) (New York, NY (multiple))
+- BAE Systems — Software Engineering Intern I (Summer 2027) 🇺🇸 (Nashua, NH)
+- Arrowstreet Capital — Quantitative Researcher Intern (Boston, MA)
+- Arrowstreet Capital — Quantitative Developer Intern (Boston, MA)
+- Two Sigma — AI Research Scientist Intern (MS / PhD) (New York, NY)
+- Optiver — Quantitative Research Intern (PhD, Austin) (Austin, TX)
+- Two Sigma — Quantitative Researcher Intern (New York, NY)
+- Optiver — Software Engineer Intern (Austin) (Austin, TX)
+- Optiver — Software Engineer Intern (Chicago) (Chicago, IL)
+- Optiver — Quantitative Intern (Chicago, IL)
+- Susquehanna — Operations Intern (Summer 2027, June start) (Bala Cynwyd, PA)
+- GE Appliances — Software Engineering Co-op (Spring 2027) (Louisville, KY)
+- Midmark — Firmware Engineering Co-op (Spring 2027) (Versailles, OH)
+- Affinius Capital — Data Scientist Intern (San Antonio, TX)
+- Circleback — Software Engineering Intern (Summer 2027) 🛂 (San Francisco, CA)
+- GE Appliances — Digital Technology Intern (Spring 2027) (Louisville, KY)
+- D. E. Shaw — Software Developer Intern (New York, NY)
+- D. E. Shaw — Quantitative Analyst Intern (New York, NY)
+- D. E. Shaw — Quantitative Analyst Intern (PhD) (New York, NY)
+- Aquatic Capital — Quantitative Researcher Intern (Summer 2027) (Chicago, IL)
+- Ellipsis Labs — Software Engineer Intern (Summer 2027) (New York, NY)
+- BlackRock — Summer Internship Program, AMERS (all tracks) (New York, NY (multiple US))
+- JPMorganChase — Asset & Wealth Management Risk Summer Analyst (2027) 🛂 (Columbus, OH (multiple US))
+- D. E. Shaw — Systems Engineering Intern (New York, NY)
+- Susquehanna — Macro Analyst Intern (Summer 2027, June start) 🛂 (New York, NY)
+- Baird — Equity Research Analyst Intern 🛂 (Milwaukee, WI)
+- LufCo — Summer Intern (CS / Software / Engineering) 🇺🇸 (Aberdeen, MD)
+- CloudFit Software — Future Intern, Early Interest (Summer 2027, Software / AI/ML / Cyber) 🇺🇸 (Lynchburg, VA)
+- Susquehanna — Quantitative Strategy Developer Intern (Summer 2027, June start) (Bala Cynwyd, PA)
+- BNP Paribas — Summer Analyst, Global Markets Sales (Boston, MA)
+- BNP Paribas — Summer Analyst, Corporate Functions Operations (Jersey City, NJ)
+- Epic — Software Developer Intern ⏳ (Verona, WI)
+- Wipfli — ERP Tech Consulting Intern (Milwaukee, WI (multiple US))
+- Cargill — Operations Management Intern (Minneapolis, MN (multiple US))
+- Walleye Capital — Quant Developer Intern (Boston, MA)
+- Susquehanna — Trading System Engineering Intern 🇺🇸 (Bala Cynwyd, PA)
+- Kudu Dynamics — Software Engineer Intern (1) 🇺🇸 (Chantilly, VA)
+- Kudu Dynamics — Software Engineer Intern (2) 🇺🇸 (Chantilly, VA)
+- Kudu Dynamics — Software Engineer Intern (3) 🇺🇸 (Chantilly, VA)
+- Cubist Systematic Strategies — Quantitative Developer Intern (New York, NY)
+
+Closed 12:
+
+- Rocket Lab — Manufacturing Engineering Intern Spring 2027 16 Sep
+- Rocket Lab — R&amp;D Engineering Intern Summer 2027 17 Sep
+- Zipline — Flight Test Engineer Intern (Spring 2027) 21 Sep
+- Muonspace — Spacecraft Test Engineering Intern (Summer 2027) 13 Oct
+- Robinhood — Finance and Strategy Intern (Summer 2027) 1 Dec
+- DV Trading — Quantitative Research Intern - Summer 2027 (DV Equities) 11 Sep
+- DV Trading — Quantitative Trading Intern - Summer 2027 (DV Equities) 11 Sep
+- DV Trading — Software Developer Intern - Summer 2027 (DV Equities) 11 Sep
+- Hermeus — Avionics Electrical Engineering Intern - Spring/Summer 2027 9 Sep
+- IMC Trading — Software Engineer Intern (Summer 2027) via tracker: sndsh404
+- IMC Trading — Hardware Engineer Intern (Summer 2027) via tracker: sndsh404
+- IMC Trading — Quantitative Trader Intern (Summer 2027) via tracker: sndsh404
+
+Trimmed 60 stale wide-net rows.
+
 ## 2026-12-29
 
 Added 60:
