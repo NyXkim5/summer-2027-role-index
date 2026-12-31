@@ -1,5 +1,81 @@
 # Changelog
 
+## 2026-12-31
+
+Added 62:
+
+- Rocket Lab — Spacecraft Operations Intern Summer 2027 (Long Beach, CA)
+- Nuro — 2027 Summer Intern, Embedded Software Engineer (Mountain View, California (HQ))
+- DENSO in North America — DENSO Summer 2027 Internship Opportunities (Southfield, MI)
+- Lockton — Summer 2027 Transaction Liability Internship (New York, NY)
+- Piper Sandler — 2027 Campus Recruiting - Investment Banking Summer Associate - Charlotte (Charlotte, NC)
+- Savannah River Nuclear Solutions — Summer Intern - PPOP Analytical Laboratories (Aiken, SC)
+- CohnReznick — Transaction Advisory Services - TAS Summer 2027 Internship – New York, NY (New York, NY)
+- Wells Fargo — 2028 Investment Banking Summer Internship – Early Careers (Charlotte, NC)
+- CohnReznick — Valuation Advisory Services - VAS Summer 2027 Internship – Chicago, IL, New York, NY &amp; Bethesda, MD (Bethesda, MD)
+- Ryan — Summer 2027 Intern, Abandoned and Unclaimed Property Consulting (Boston, MA)
+- Susquehanna — Quantitative Systematic Trading Intern (PhD, Summer 2027) (New York, NY)
+- Susquehanna — Quantitative Systematic Trading Intern (Master's, Summer 2027) (New York, NY)
+- Kearney & Company — IT Audit Intern (Summer 2027) 🇺🇸 (Alexandria, VA (remote))
+- Arrowstreet Capital — Quantitative Researcher Intern (Boston, MA)
+- Arrowstreet Capital — Quantitative Developer Intern (Boston, MA)
+- Flow Traders — Quantitative Trading Intern (Summer 2027) (New York, NY)
+- Palantir — Software Engineer Intern (Summer 2027, grad 2028) (New York, NY (multiple US))
+- Palantir — Software Engineer Intern, Infrastructure (Summer 2027, grad 2028) (New York, NY (multiple US))
+- Palantir — Software Engineer Intern, Production Infrastructure (Summer 2027, grad 2028) (New York, NY (multiple US))
+- Palantir — Software Engineer Intern, Defense Tech (Summer 2027, grad 2028) (Washington, DC (multiple US))
+- Palantir — Year at Palantir, Forward Deployed Software Engineer Intern ⏳ (New York, NY (multiple US))
+- LA-Tech.org — Technical Intern, Software / Cyber / AI (Spring 2027, remote) (Los Angeles, CA / Remote (US))
+- JPMorganChase — Corporate Analyst Development Program Summer Analyst (2027) 🛂 (New York, NY (multiple US))
+- DTCC — Information Technology Intern (2027 Summer) 🛂 (Jersey City, NJ (multiple US))
+- Two Sigma — AI Research Scientist Intern (MS / PhD) (New York, NY)
+- Optiver — Quantitative Research Intern (PhD, Austin) (Austin, TX)
+- Two Sigma — Quantitative Researcher Intern (New York, NY)
+- Optiver — Software Engineer Intern (Austin) (Austin, TX)
+- Optiver — Software Engineer Intern (Chicago) (Chicago, IL)
+- Optiver — Quantitative Intern (Chicago, IL)
+- Susquehanna — Operations Intern (Summer 2027, June start) (Bala Cynwyd, PA)
+- GE Appliances — Software Engineering Co-op (Spring 2027) (Louisville, KY)
+- Virtu Financial — Quantitative Researcher Intern (2027, Undergrad) (New York, NY)
+- Midmark — Firmware Engineering Co-op (Spring 2027) (Versailles, OH)
+- Affinius Capital — Data Scientist Intern (San Antonio, TX)
+- Circleback — Software Engineering Intern (Summer 2027) 🛂 (San Francisco, CA)
+- StepStone Group — Private Equity Infrastructure & Real Assets Summer Analyst 🛂 (New York, NY)
+- Voloridge Investment Management — Quantitative Developer Intern (2027) (Jupiter, FL)
+- Voloridge Investment Management — Quantitative Research Intern (2027) (Jupiter, FL)
+- GE Aerospace — Engines Engineering Co-op, Computer/Software Engineering (Spring 2027, Returning Students) 🛂 🇺🇸 (Cincinnati, OH / Lynn, MA)
+- GE Appliances — Digital Technology Intern (Spring 2027) (Louisville, KY)
+- Skydio — Software Engineer Intern (Fall 2026 / Winter 2027) (San Mateo, CA)
+- Stoke Space — Software Engineer Intern 🇺🇸 (Kent, WA)
+- D. E. Shaw — Software Developer Intern (New York, NY)
+- D. E. Shaw — Quantitative Analyst Intern (New York, NY)
+- D. E. Shaw — Quantitative Analyst Intern (PhD) (New York, NY)
+- D. E. Shaw — Systems Engineering Intern (New York, NY)
+- BNP Paribas — Summer Analyst, Global Markets Sales (Boston, MA)
+- Epic — Software Developer Intern ⏳ (Verona, WI)
+- Wipfli — ERP Tech Consulting Intern (Milwaukee, WI (multiple US))
+- Susquehanna — Trading System Engineering Intern 🇺🇸 (Bala Cynwyd, PA)
+- Nash — Full Stack Engineering Intern 🇺🇸 ⏳ (San Francisco, CA)
+- Trata — Research Scientist Intern ⏳ (San Francisco, CA / New York, NY)
+- Naive — Software Engineer Intern 🇺🇸 ⏳ (San Francisco, CA / Remote (US))
+- Paragon — Forward Deployed Engineer Intern 🇺🇸 (San Francisco, CA)
+- DimeHealth AI — Forward Deployed Engineering Intern ⏳ (New York, NY)
+- PlanetiQ — Entry-Level Embedded Software Engineer (Golden, CO)
+- PlanetiQ — Entry-Level Full-Stack Software Engineer (Golden, CO)
+- Gauntlet — Software Engineer (Early Career) (Remote, U.S.)
+- DMC Engineering - Campus Recruiting — Entry Level Software Engineer (Texas A&M Spring 2027) (Chicago, IL)
+- Pae — Entry Level Software Engineer (Dahlgren, VA)
+- DMC Engineering - Campus Recruiting — Entry Level Software Engineer (University of Dayton Spring 2027) (Chicago, IL)
+
+Closed 4:
+
+- Skydio — Key Account Leader, Campus 29 Oct
+- Skydio — Solutions Engineer – State, Local, Educational (SLED) Campus Security 5 Nov
+- Rocket Lab — Turbomachinery Intern Summer 2027 9 Sep
+- Base Power — Accounting Intern 16 Sep
+
+Trimmed 60 stale wide-net rows.
+
 ## 2026-12-30
 
 Added 64:
