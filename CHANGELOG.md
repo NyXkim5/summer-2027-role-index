@@ -1,5 +1,92 @@
 # Changelog
 
+## 2027-01-01
+
+Added 60:
+
+- Health Care Service Corporation — Early Careers - Customer Service Business Analyst Intern (Chicago, IL)
+- Health Care Service Corporation — Early Careers - Systems Analyst Intern (Chicago, IL)
+- Wells Fargo — 2028 CIB Chief Operating Office Summer Internship – Early Careers (Charlotte) (Charlotte, NC)
+- NXP Semiconductors — Field Applications Engineer (FAE) Intern - Summer 2027 (Austin, TX)
+- Vizient — 2027 Summer Internship – Pharmacy Commit (Alpharetta, GA)
+- AdventHealth — Nurse Residency Program Spring Cohort (Ocala, FL)
+- Vizient — 2027 Summer Internship - Pharmacy Aggregation (Alpharetta, GA)
+- LPL Financial — New Grad Summer 2027 - Financial Service Professional (Fort Mill) (Fort Mill, SC)
+- Northwestern Mutual — College Financial Representative Internship - Summer 2027 (St Louis, MO)
+- Diageo — Supply Leadership Development Program (Stamford, CT)
+- Evonik — Evonik Rotation Program - Early Career Engineers (Mobile, AL)
+- Union Tank Car Company - UTLX — Business Analyst Intern (Chicago, IL)
+- Savannah River Nuclear Solutions — Summer Intern - Program Analyst (Aiken, SC)
+- BioMed Realty — Internship - Business Transformation, San Diego (Summer 2027) (San Diego, CA)
+- Sandhills Global — Business Analyst Intern (Lincoln, NE)
+- Roche — 2027 Summer Intern - PHCS Assay Development (Tucson, AZ)
+- Enterprise — Sales Management Trainee Intern (Charlottesville, VA)
+- Lazard — 2028 Summer Analyst - New York M&amp;A / Restructuring Generalist (New York, United States)
+- Autoliv — Business Analyst / PMO Intern (Auburn Hills, MI)
+- LewisGale Regional Health System — New Grad RN Residency (Blacksburg, VA)
+- BNP Paribas — 2027 - Summer Associate Internship – Global Banking, Corporate Finance (New York, NY)
+- Google — Software Engineering Intern, BS (Summer 2027) (Mountain View, CA (multiple US))
+- Kearney & Company — IT Audit Intern (Summer 2027) 🇺🇸 (Alexandria, VA (remote))
+- Arrowstreet Capital — Quantitative Researcher Intern (Boston, MA)
+- Arrowstreet Capital — Quantitative Developer Intern (Boston, MA)
+- Two Sigma — AI Research Scientist Intern (MS / PhD) (New York, NY)
+- Tower Research Capital — Quantitative Trader Intern (Summer 2027) (New York, NY / Chicago, IL)
+- Tower Research Capital — Quantitative Developer Intern (Summer 2027) (New York, NY / Chicago, IL)
+- Optiver — Quantitative Research Intern (PhD, Austin) (Austin, TX)
+- Optiver — Quantitative Research Intern (PhD, Chicago) (Chicago, IL)
+- Two Sigma — Quantitative Researcher Intern (New York, NY)
+- Optiver — Software Engineer Intern (Austin) (Austin, TX)
+- Optiver — Software Engineer Intern (Chicago) (Chicago, IL)
+- Optiver — Quantitative Intern (Chicago, IL)
+- Susquehanna — Operations Intern (Summer 2027, June start) (Bala Cynwyd, PA)
+- GE Appliances — Software Engineering Co-op (Spring 2027) (Louisville, KY)
+- Medpace — Feasibility Informatics Intern / Co-op (Spring 2027) (Cincinnati, OH)
+- Amazon — Operations Finance Rotational Program Intern 🛂 (Seattle, WA / Arlington, VA)
+- Delta Air Lines — Reservations Co-op (Spring 2027, data analytics / process improvement) (Atlanta, GA)
+- Midmark — Firmware Engineering Co-op (Spring 2027) (Versailles, OH)
+- Affinius Capital — Data Scientist Intern (San Antonio, TX)
+- Circleback — Software Engineering Intern (Summer 2027) 🛂 (San Francisco, CA)
+- GE Appliances — Digital Technology Intern (Spring 2027) (Louisville, KY)
+- D. E. Shaw — Software Developer Intern (New York, NY)
+- D. E. Shaw — Quantitative Analyst Intern (New York, NY)
+- D. E. Shaw — Quantitative Analyst Intern (PhD) (New York, NY)
+- TikTok — Research Scientist Intern, TikTok Recommendation NextGen LLM (PhD, 2027 Start) (San Jose, CA)
+- TikTok — Applied Scientist Intern, Trust & Safety Multimodal Foundation Model (PhD, 2027 Start) (San Jose, CA / Seattle, WA)
+- ASM — Software Engineering Intern (Spring 2027) ()
+- TikTok — Applied Scientist Intern, Business Integrity (PhD, 2027 Start) (San Jose, CA)
+- TikTok — Applied Scientist Intern, Monetization GenAI (PhD, 2027 Start) (San Jose, CA)
+- TikTok — Applied Scientist Intern, Monetization Technology (PhD, 2027 Start) (San Jose, CA)
+- TikTok — Research Scientist Intern, E-commerce Recommendation LLM (PhD, 2027 Start) (San Jose, CA / Seattle, WA)
+- Citi — Services Summer Analyst (2027, grad Dec 2027 – May 2028) 🛂 (New York, NY)
+- Aquatic Capital — Software Engineer Intern (Summer 2027) (Chicago, IL)
+- D. E. Shaw — Systems Engineering Intern (New York, NY)
+- BNP Paribas — Summer Analyst, Global Markets Sales (Boston, MA)
+- Epic — Software Developer Intern ⏳ (Verona, WI)
+- Wipfli — ERP Tech Consulting Intern (Milwaukee, WI (multiple US))
+- Susquehanna — Trading System Engineering Intern 🇺🇸 (Bala Cynwyd, PA)
+
+Closed 17:
+
+- Rocket Lab — Manufacturing Engineering Intern Spring 2027 16 Sep
+- Robinhood — Product Design Intern (Summer 2027) 1 Dec
+- Robinhood — Corporate and Commercial Legal Intern (Summer 2027) 1 Dec
+- Robinhood — Corporate Treasury Operations Intern (Summer 2027) 1 Dec
+- Robinhood — Crypto Legal Intern (Summer 2027) 1 Dec
+- Robinhood — Financial Analyst Intern (Summer 2027) 1 Dec
+- Robinhood — Financial Reporting Intern (Summer 2027) 11 Dec
+- Robinhood — Software Engineering Intern, iOS (Summer 2027) 1 Dec
+- Robinhood — Capital Markets Intern (Summer 2027) 1 Dec
+- Robinhood — Corporate Systems Intern (Summer 2027) 1 Dec
+- Robinhood — Crypto Compliance Intern (Summer 2027) 1 Dec
+- Robinhood — Enterprise Security Intern (Summer 2027) 1 Dec
+- Robinhood — Government Affairs Intern (Summer 2027) 1 Dec
+- Robinhood — Internal Audit Intern (Summer 2027) 1 Dec
+- Robinhood — Internal Communications Intern (Summer 2027) 1 Dec
+- Voloridge Investment Management — Quantitative Developer Intern (2027) via tracker: sndsh404
+- Skydio — Software Engineer Intern (Fall 2026 / Winter 2027) via tracker: sndsh404
+
+Trimmed 60 stale wide-net rows.
+
 ## 2026-12-31
 
 Added 62:
